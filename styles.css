@@ -1176,6 +1176,7 @@ h2 {
 .contact-photo {
   width: 100%;
   max-width: 320px;
+  aspect-ratio: 4 / 5;
   justify-self: end;
   border: 1px solid var(--line-strong);
   border-radius: 14px;
@@ -1186,6 +1187,9 @@ h2 {
 
 .contact-photo img {
   width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
   display: block;
 }
 
@@ -1288,13 +1292,55 @@ body.modo-rapido .nav-links {
 }
 
 @media (max-width: 960px) {
-  .nav-links { display: none; }
+  #nav {
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+  .nav-links {
+    order: 3;
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    gap: 16px;
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
   .hero-grid, .split, .timeline-grid, .contact-grid {
     grid-template-columns: 1fr;
   }
-  .portrait-stage, .contact-photo {
-    justify-self: start;
-    max-width: 360px;
+  .hero-grid {
+    gap: 28px;
+  }
+  .portrait-stage {
+    order: -1;
+    justify-self: center;
+    max-width: 280px;
+    aspect-ratio: 4 / 5;
+    border-radius: 18px;
+  }
+  .portrait-img {
+    object-position: center 12%;
+    filter: grayscale(0%) contrast(1.02);
+  }
+  .portrait-badge {
+    bottom: 8px;
+    left: 8px;
+    right: 8px;
+    padding: 7px 10px;
+    font-size: 10px;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+  }
+  .contact-photo {
+    justify-self: center;
+    max-width: 230px;
+    aspect-ratio: 1 / 1;
+    border-radius: 18px;
+    margin-top: 8px;
   }
   .pipe-4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1316,23 +1362,95 @@ body.modo-rapido .nav-links {
 }
 
 @media (max-width: 600px) {
+  .band {
+    padding: 52px 16px;
+  }
+  .hero {
+    padding-top: 28px;
+  }
   #nav {
     gap: 8px;
-    padding: 11px 14px;
+    padding: 10px 14px;
   }
   .brand {
-    font-size: 15px;
-    white-space: normal;
+    font-size: 16px;
+    white-space: nowrap;
   }
   .nav-controls {
     gap: 5px;
     flex-shrink: 0;
   }
   .ctrl-btn {
-    padding: 5px 8px;
-    font-size: 11px;
+    padding: 5px 9px;
+    font-size: 11.5px;
   }
-  .quick-index, .pipe-4, .rap-head, .rap-row {
+  .portrait-stage {
+    max-width: 245px;
+    aspect-ratio: 4 / 5;
+  }
+  .portrait-badge {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    padding: 7px 10px;
+    font-size: 10px;
+    white-space: normal;
+  }
+  h1 {
+    font-size: clamp(50px, 14vw, 68px);
+  }
+  h2 {
+    font-size: clamp(32px, 9.5vw, 46px);
+  }
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 12px;
+  }
+  .hero-stats .h-stat:last-child {
+    grid-column: 1 / -1;
+  }
+  .hero-actions {
+    gap: 10px;
+  }
+  .btn-primary, .btn-ghost {
+    padding: 10px 16px;
+    font-size: 13.5px;
+  }
+  .canvas-card, .pong-shell, .proj-card {
+    padding: 14px;
+  }
+  .svc-visual {
+    margin: -14px -14px 14px;
+    height: 78px;
+  }
+  .bar-row {
+    grid-template-columns: 88px 1fr 44px;
+    gap: 8px;
+    font-size: 12px;
+  }
+  .milestones {
+    padding-left: 18px;
+  }
+  .ms::before {
+    left: -25px;
+  }
+  .att {
+    font-size: clamp(48px, 14.5vw, 76px);
+  }
+  .contact-photo {
+    max-width: 200px;
+    aspect-ratio: 1 / 1;
+  }
+  .rap-head {
+    grid-template-columns: 78px 1fr;
+    gap: 14px;
+  }
+  .rap-head img {
+    width: 78px;
+    height: 78px;
+  }
+  .quick-index, .pipe-4, .rap-row {
     grid-template-columns: 1fr;
   }
   .q-item:nth-child(even) {
