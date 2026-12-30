@@ -11,8 +11,8 @@
   --yellow: #FFE500;
   --red: #FF3D14;
   --heat: linear-gradient(90deg, var(--blue), var(--cyan) 36%, var(--yellow) 72%, var(--red));
-  --disp: 'Plus Jakarta Sans', 'Instrument Sans', system-ui, sans-serif;
-  --body: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+  --disp: 'Archivo Narrow', 'Arial Narrow', Arial, sans-serif;
+  --body: 'Archivo Narrow', 'Arial Narrow', 'Instrument Sans', Arial, sans-serif;
   --mono: ui-monospace, 'SFMono-Regular', Menlo, monospace;
 }
 
@@ -41,8 +41,9 @@ html {
   background: var(--bg);
   color: var(--fg);
   font-family: var(--body);
-  font-size: 17px;
-  line-height: 1.55;
+  font-size: 18px;
+  line-height: 1.48;
+  letter-spacing: -0.015em;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -96,9 +97,10 @@ button {
 
 .brand {
   font-family: var(--disp);
-  font-weight: 700;
-  font-size: 15px;
-  letter-spacing: -0.015em;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -0.035em;
+  text-transform: lowercase;
   white-space: nowrap;
 }
 
@@ -198,21 +200,22 @@ button {
 .eyebrow .dot.yellow { background: var(--yellow); }
 .eyebrow .dot.red { background: var(--red); }
 
-/* Display Headings — crisp editorial sans, zero stretched AI look */
+/* Display Headings — brat-inspired condensed neo-grotesque */
 h1, h2 {
   font-family: var(--disp);
-  font-weight: 800;
-  line-height: 1.02;
-  letter-spacing: -0.035em;
+  font-weight: 500;
+  line-height: 0.94;
+  letter-spacing: -0.045em;
+  text-transform: lowercase;
 }
 
 h1 {
-  font-size: clamp(46px, 6.8vw, 102px);
+  font-size: clamp(64px, 9.2vw, 138px);
 }
 
 h2 {
-  font-size: clamp(32px, 4.6vw, 68px);
-  margin-bottom: 22px;
+  font-size: clamp(42px, 5.8vw, 84px);
+  margin-bottom: 20px;
 }
 
 .wave {
@@ -941,10 +944,11 @@ h2 {
   display: flex;
   flex-wrap: nowrap;
   font-family: var(--disp);
-  font-size: clamp(46px, 8vw, 118px);
-  font-weight: 800;
-  line-height: 0.96;
-  letter-spacing: -0.035em;
+  font-size: clamp(60px, 10.5vw, 152px);
+  font-weight: 500;
+  line-height: 0.92;
+  letter-spacing: -0.05em;
+  text-transform: lowercase;
   user-select: none;
   margin-bottom: 22px;
   cursor: default;
