@@ -424,16 +424,18 @@
           }
         }
         const dm = Math.hypot(p.x - mx, p.y - my);
-        if (dm < 170) {
-          ctx.strokeStyle = `rgba(85, 100, 255, ${(1 - dm / 170) * 0.38})`;
+        const hue = (i * 22 + performance.now() * 0.04) % 360;
+        if (dm < 185) {
+          ctx.strokeStyle = `hsla(${hue}, 100%, 60%, ${(1 - dm / 185) * 0.65})`;
+          ctx.lineWidth = 1.4;
           ctx.beginPath();
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(mx, my);
           ctx.stroke();
         }
-        ctx.fillStyle = dm < 170 ? '#19D3FF' : 'rgba(255,255,255,0.28)';
+        ctx.fillStyle = dm < 185 ? `hsl(${hue}, 100%, 62%)` : 'rgba(255,255,255,0.34)';
         ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.arc(p.x, p.y, dm < 185 ? p.r * 1.45 : p.r, 0, Math.PI * 2);
         ctx.fill();
       }
       requestAnimationFrame(tick);
@@ -527,12 +529,12 @@
 
     let current = 'nordex';
     const nodes = [
-      { id: 0, label: 'User / API', x: 78, y: 195, color: '#5564FF' },
-      { id: 1, label: 'LangGraph\nRouter', x: 222, y: 112, color: '#19D3FF' },
-      { id: 2, label: 'Vector DB\n(RAG)', x: 222, y: 278, color: '#19D3FF' },
-      { id: 3, label: 'MCP Tool\nServers', x: 398, y: 108, color: '#FFE500' },
-      { id: 4, label: 'Azure AI /\nDatabricks', x: 398, y: 282, color: '#FFE500' },
-      { id: 5, label: 'Verified\nOutput', x: 560, y: 195, color: '#FF3D14' }
+      { id: 0, label: 'User / API', x: 78, y: 195, color: '#ff2a5f' },
+      { id: 1, label: 'LangGraph\nRouter', x: 222, y: 112, color: '#ff7a00' },
+      { id: 2, label: 'Vector DB\n(RAG)', x: 222, y: 278, color: '#ffe600' },
+      { id: 3, label: 'MCP Tool\nServers', x: 398, y: 108, color: '#00e676' },
+      { id: 4, label: 'Azure AI /\nDatabricks', x: 398, y: 282, color: '#00d4ff' },
+      { id: 5, label: 'Verified\nOutput', x: 560, y: 195, color: '#d400ff' }
     ];
     const edges = [[0,1],[0,2],[1,2],[1,3],[1,4],[2,4],[3,5],[4,5],[2,5]];
 
@@ -593,7 +595,7 @@
           const u = 1 - p;
           const px = u*u*u*na.x + 3*u*u*p*cx + 3*u*p*p*cx + p*p*p*nb.x;
           const py = u*u*u*na.y + 3*u*u*p*na.y + 3*u*p*p*nb.y + p*p*p*nb.y;
-          const col = p < 0.33 ? '#5564FF' : p < 0.66 ? '#19D3FF' : '#FFE500';
+          const col = `hsl(${(p * 320 + idx * 40) % 360}, 100%, 60%)`;
           ctx.save();
           ctx.shadowBlur = 14;
           ctx.shadowColor = col;
@@ -835,11 +837,13 @@
 
     function heatColor(v) {
       const stops = [
-        [0.0, [20, 21, 56]],
-        [0.32, [85, 100, 255]],
-        [0.58, [25, 211, 255]],
-        [0.78, [255, 229, 0]],
-        [1.0, [255, 61, 20]]
+        [0.0, [10, 10, 22]],
+        [0.2, [91, 77, 255]],
+        [0.4, [0, 212, 255]],
+        [0.6, [0, 230, 118]],
+        [0.78, [255, 230, 0]],
+        [0.9, [255, 122, 0]],
+        [1.0, [255, 42, 95]]
       ];
       for (let i = 0; i < stops.length - 1; i++) {
         const [t0, c0] = stops[i], [t1, c1] = stops[i + 1];
@@ -1097,27 +1101,29 @@
       ctx.lineTo(GAME_W, H);
       ctx.stroke();
 
-      // Ball trail
+      // Ball rainbow trail
       trail.forEach((pt, idx) => {
-        ctx.fillStyle = `rgba(255, 61, 20, ${(idx / trail.length) * 0.45})`;
+        const hue = (idx * 34 + performance.now() * 0.2) % 360;
+        ctx.fillStyle = `hsla(${hue}, 100%, 60%, ${(idx / trail.length) * 0.7})`;
         ctx.beginPath();
-        ctx.arc(pt.x, pt.y, 3 + (idx / trail.length) * 4, 0, Math.PI * 2);
+        ctx.arc(pt.x, pt.y, 3 + (idx / trail.length) * 4.5, 0, Math.PI * 2);
         ctx.fill();
       });
 
-      ctx.fillStyle = playMode ? '#FFE500' : '#5564FF';
+      ctx.fillStyle = '#ffffff';
       ctx.beginPath();
       ctx.roundRect(16, leftY, paddleW, paddleH, 4);
       ctx.fill();
-      ctx.fillStyle = '#19D3FF';
+      ctx.fillStyle = '#ffffff';
       ctx.beginPath();
       ctx.roundRect(GAME_W - 26, rightY, paddleW, paddleH, 4);
       ctx.fill();
 
       ctx.save();
-      ctx.shadowBlur = 14;
-      ctx.shadowColor = '#FF3D14';
-      ctx.fillStyle = '#FF3D14';
+      const bHue = (performance.now() * 0.18) % 360;
+      ctx.shadowBlur = 16;
+      ctx.shadowColor = `hsl(${bHue}, 100%, 60%)`;
+      ctx.fillStyle = '#ffffff';
       ctx.beginPath();
       ctx.arc(ball.x, ball.y, 7, 0, Math.PI * 2);
       ctx.fill();
@@ -1222,9 +1228,9 @@
     });
   });
 
-  /* ---------------------- 11. INTERACTIVE "Hablamos" ---------------------- */
+  /* ---------------------- 11. INTERACTIVE RAINBOW "Hablamos" ---------------------- */
   const attWord = document.getElementById('attWord');
-  const attColors = ['#5564FF', '#19D3FF', '#FFE500', '#FF3D14'];
+  const attColors = ['#ff2a5f', '#ff7a00', '#ffe600', '#00e676', '#00d4ff', '#5b4dff', '#d400ff'];
   attWord.addEventListener('mousemove', (e) => {
     const spans = [...attWord.querySelectorAll('span')];
     spans.forEach((sp, i) => {

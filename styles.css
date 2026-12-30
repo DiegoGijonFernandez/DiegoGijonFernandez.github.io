@@ -1,37 +1,43 @@
 :root {
-  --bg: #120e16;
-  --bg-elev: #1a1421;
-  --bg-card: rgba(28, 22, 36, 0.78);
-  --bg-glass: rgba(18, 14, 22, 0.8);
+  --bg: #050507;
+  --bg-elev: #0d0d11;
+  --bg-card: rgba(13, 13, 17, 0.88);
+  --bg-glass: rgba(5, 5, 7, 0.84);
   --fg: #ffffff;
-  --soft: #c9c0ce;
-  --dim: #8c8296;
-  --line: rgba(255, 255, 255, 0.11);
-  --line-strong: rgba(255, 255, 255, 0.24);
-  --blue: #5564FF;
-  --cyan: #19D3FF;
-  --yellow: #FFE500;
-  --red: #FF3D14;
-  --heat: linear-gradient(90deg, var(--blue), var(--cyan) 36%, var(--yellow) 72%, var(--red));
+  --soft: #bcbcc6;
+  --dim: #7c7c88;
+  --line: rgba(255, 255, 255, 0.13);
+  --line-strong: rgba(255, 255, 255, 0.3);
+  --blue: #5b4dff;
+  --cyan: #00d4ff;
+  --green: #00e676;
+  --yellow: #ffe600;
+  --orange: #ff7a00;
+  --red: #ff2a5f;
+  --violet: #d400ff;
+  --heat: linear-gradient(90deg, #ff2a5f, #ff7a00 18%, #ffe600 36%, #00e676 54%, #00d4ff 72%, #5b4dff 88%, #d400ff);
   --disp: 'Archivo Narrow', 'Arial Narrow', Arial, sans-serif;
   --body: 'Instrument Sans', system-ui, -apple-system, sans-serif;
   --mono: ui-monospace, 'SFMono-Regular', Menlo, monospace;
 }
 
 :root.claro {
-  --bg: #F3F1F7;
-  --bg-elev: #ffffff;
-  --bg-card: rgba(255, 255, 255, 0.9);
-  --bg-glass: rgba(243, 241, 247, 0.86);
-  --fg: #140f19;
-  --soft: #4e4658;
-  --dim: #797086;
-  --line: rgba(20, 15, 25, 0.12);
-  --line-strong: rgba(20, 15, 25, 0.28);
-  --blue: #3041F0;
-  --cyan: #007FAB;
-  --yellow: #B57600;
-  --red: #DB2F0A;
+  --bg: #ffffff;
+  --bg-elev: #f5f5f7;
+  --bg-card: rgba(255, 255, 255, 0.94);
+  --bg-glass: rgba(255, 255, 255, 0.88);
+  --fg: #050507;
+  --soft: #44444f;
+  --dim: #767682;
+  --line: rgba(5, 5, 7, 0.12);
+  --line-strong: rgba(5, 5, 7, 0.28);
+  --blue: #4638f0;
+  --cyan: #008eb3;
+  --green: #009e52;
+  --yellow: #c48f00;
+  --orange: #e05e00;
+  --red: #e0184a;
+  --violet: #a600d4;
 }
 
 *, *::before, *::after {
@@ -58,7 +64,7 @@ body {
   position: relative;
 }
 
-/* Subtle ambient architectural mesh glow */
+/* Prismatic rainbow ambient prism glow on pure obsidian black */
 body::before {
   content: '';
   position: fixed;
@@ -66,15 +72,22 @@ body::before {
   pointer-events: none;
   z-index: -1;
   background:
-    radial-gradient(620px circle at 14% 12%, rgba(85, 100, 255, 0.13), transparent 62%),
-    radial-gradient(540px circle at 84% 24%, rgba(25, 211, 255, 0.09), transparent 60%),
-    radial-gradient(580px circle at 50% 82%, rgba(255, 61, 20, 0.06), transparent 65%);
+    radial-gradient(560px circle at 10% 8%, rgba(255, 42, 95, 0.11), transparent 58%),
+    radial-gradient(580px circle at 88% 18%, rgba(0, 212, 255, 0.11), transparent 58%),
+    radial-gradient(540px circle at 50% 56%, rgba(91, 77, 255, 0.08), transparent 62%),
+    radial-gradient(540px circle at 80% 88%, rgba(0, 230, 118, 0.08), transparent 60%);
 }
 
 :root.claro body::before {
   background:
-    radial-gradient(620px circle at 14% 12%, rgba(48, 65, 240, 0.06), transparent 62%),
-    radial-gradient(540px circle at 84% 24%, rgba(0, 127, 171, 0.05), transparent 60%);
+    radial-gradient(560px circle at 10% 8%, rgba(255, 42, 95, 0.06), transparent 58%),
+    radial-gradient(580px circle at 88% 18%, rgba(0, 212, 255, 0.07), transparent 58%),
+    radial-gradient(540px circle at 76% 86%, rgba(212, 0, 255, 0.05), transparent 60%);
+}
+
+@keyframes rainbowShift {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
 }
 
 a {
@@ -90,17 +103,19 @@ button {
   cursor: pointer;
 }
 
-/* Top heatmap scroll progress bar */
+/* Top prismatic rainbow scroll progress bar */
 #progress {
   position: fixed;
   top: 0;
   left: 0;
-  height: 3px;
+  height: 4px;
   width: 0%;
   background: var(--heat);
+  background-size: 200% 100%;
+  animation: rainbowShift 6s linear infinite;
   z-index: 200;
   pointer-events: none;
-  box-shadow: 0 0 12px rgba(25, 211, 255, 0.45);
+  box-shadow: 0 0 18px rgba(0, 212, 255, 0.55);
 }
 
 /* Sticky Navbar */
@@ -245,6 +260,20 @@ h1, h2 {
 
 h1 {
   font-size: clamp(60px, 8.6vw, 132px);
+  position: relative;
+  display: inline-block;
+}
+
+h1::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 5px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: var(--heat);
+  background-size: 200% 100%;
+  animation: rainbowShift 5s linear infinite;
 }
 
 h2 {
@@ -423,22 +452,23 @@ h2 {
 }
 
 .btn-primary {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 12px 22px;
+  padding: 12px 24px;
   border-radius: 999px;
   background: var(--fg);
   color: var(--bg);
   font-weight: 700;
   font-size: 14px;
   letter-spacing: 0.01em;
-  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s, opacity 0.2s;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s, background 0.25s, color 0.25s;
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 28px rgba(25, 211, 255, 0.2);
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--cyan), 0 12px 32px rgba(212, 0, 255, 0.35);
 }
 
 .btn-ghost {
@@ -545,8 +575,10 @@ h2 {
   top: 0;
   left: 0;
   right: 0;
-  height: 3px;
+  height: 4px;
   background: var(--heat);
+  background-size: 200% 100%;
+  animation: rainbowShift 5s linear infinite;
 }
 
 .proof-top {
@@ -670,7 +702,27 @@ h2 {
   pointer-events: none;
   opacity: 0;
   transition: opacity 0.3s ease;
-  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(25, 211, 255, 0.11), transparent 60%);
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(0, 212, 255, 0.14), rgba(212, 0, 255, 0.07) 42%, transparent 65%);
+}
+
+.canvas-card::after,
+.proj-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--heat);
+  background-size: 200% 100%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.canvas-card:hover::after,
+.proj-card:hover::after {
+  opacity: 1;
+  animation: rainbowShift 4s linear infinite;
 }
 
 .canvas-card:hover::before,
@@ -708,7 +760,7 @@ h2 {
 .canvas-wrap canvas {
   width: 100%;
   display: block;
-  background: #0d0a11;
+  background: #050507;
   border: 1px solid var(--line);
   border-radius: 8px;
 }
@@ -721,6 +773,8 @@ h2 {
   line-height: 0.96;
   letter-spacing: -0.035em;
   background: var(--heat);
+  background-size: 200% 100%;
+  animation: rainbowShift 7s linear infinite;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -890,7 +944,7 @@ h2 {
   height: 92px;
   margin: -24px -24px 18px;
   padding: 14px 20px;
-  background: linear-gradient(135deg, rgba(85, 100, 255, 0.12), rgba(25, 211, 255, 0.05));
+  background: linear-gradient(135deg, rgba(255, 42, 95, 0.14), rgba(0, 212, 255, 0.1));
   border-bottom: 1px solid var(--line);
   display: flex;
   align-items: center;
@@ -899,15 +953,15 @@ h2 {
 }
 
 .svc-visual.v2 {
-  background: linear-gradient(135deg, rgba(25, 211, 255, 0.12), rgba(255, 229, 0, 0.05));
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.15), rgba(0, 230, 118, 0.1));
 }
 
 .svc-visual.v3 {
-  background: linear-gradient(135deg, rgba(255, 229, 0, 0.1), rgba(255, 61, 20, 0.07));
+  background: linear-gradient(135deg, rgba(255, 230, 0, 0.14), rgba(255, 122, 0, 0.12));
 }
 
 .svc-visual.v4 {
-  background: linear-gradient(135deg, rgba(255, 61, 20, 0.1), rgba(85, 100, 255, 0.1));
+  background: linear-gradient(135deg, rgba(91, 77, 255, 0.16), rgba(212, 0, 255, 0.13));
 }
 
 .svc-visual svg {
@@ -950,7 +1004,7 @@ h2 {
   width: 100%;
   height: auto;
   display: block;
-  background: #0d0a11;
+  background: #050507;
   border: 1px solid var(--line);
   border-radius: 8px;
   cursor: ns-resize;
@@ -1076,7 +1130,8 @@ h2 {
   display: flex;
   flex-direction: column;
   padding-left: 26px;
-  border-left: 2px solid var(--line);
+  border-left: 2px solid transparent;
+  border-image: linear-gradient(180deg, #ff2a5f, #ffe600, #00e676, #00d4ff, #d400ff) 1;
 }
 
 .ms {
