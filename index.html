@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Diego Gijón Fernández — AI &amp; ML Software Engineer</title>
-  <meta name="theme-color" content="#17121B" />
-  <meta name="description" content="AI &amp; ML Software Engineer en Nordex Group. Sistemas agénticos LLM (LangGraph, MCP, RAG, Azure AI Foundry), visión por computador (YOLO + OCR) y ML en producción." />
+  <meta name="theme-color" content="#120e16" />
+  <meta name="description" content="AI &amp; ML Software Engineer en Nordex Group. Sistemas agénticos LLM (LangGraph, MCP, RAG, Azure AI Foundry), visión por computador (YOLO + OCR), ML financiero y desarrollo freelance en Fiverr y Malt." />
 
   <!-- Open Graph / LinkedIn Card -->
   <meta property="og:type" content="website" />
@@ -22,13 +22,12 @@
   <meta name="twitter:description" content="Sistemas agénticos LLM, visión por computador (YOLO + OCR), detección de fraude y servicios freelance en Fiverr y Malt." />
   <meta name="twitter:image" content="https://diegogijonfernandez.github.io/og-v3.png" />
 
-  <!-- Inline SVG Favicon echoing the 4 heatmap bars -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2317121B'/%3E%3Crect x='12' y='24' width='7' height='28' rx='2' fill='%235564FF'/%3E%3Crect x='23' y='14' width='7' height='38' rx='2' fill='%2319D3FF'/%3E%3Crect x='34' y='20' width='7' height='32' rx='2' fill='%23FFE500'/%3E%3Crect x='45' y='10' width='7' height='42' rx='2' fill='%23FF3D14'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23120e16'/%3E%3Crect x='12' y='24' width='7' height='28' rx='2' fill='%235564FF'/%3E%3Crect x='23' y='14' width='7' height='38' rx='2' fill='%2319D3FF'/%3E%3Crect x='34' y='20' width='7' height='32' rx='2' fill='%23FFE500'/%3E%3Crect x='45' y='10' width='7' height='42' rx='2' fill='%23FF3D14'/%3E%3C/svg%3E" />
 
-  <!-- Brat-inspired Condensed Neo-Grotesque (Archivo Narrow + Arial Narrow) + Clean Body -->
+  <!-- Brat-inspired Condensed Neo-Grotesque (Archivo Narrow) + Clean Body (Instrument Sans) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -58,18 +57,34 @@
 
     <!-- HERO -->
     <section id="top" class="band hero">
+      <canvas id="heroBgCanvas" aria-hidden="true"></canvas>
       <div class="hero-grid">
         <div>
-          <div class="eyebrow"><span class="dot"></span> <span data-i18n="hero_eyebrow">PORTFOLIO INTERACTIVO · MADRID / EUROPA</span></div>
+          <div class="eyebrow"><span class="dot"></span> <span data-i18n="hero_eyebrow">Portfolio interactivo · Madrid / Europa</span></div>
           <h1>Diego<br />Gijón</h1>
           <p class="hero-sub" data-i18n="hero_role">AI &amp; ML Software Engineer · Nordex Group</p>
           <p class="hero-bio" data-i18n="hero_bio">
             Ingeniero de IA con base en Bioinformática e Ingeniería del Software. Diseño sistemas agénticos con LLMs, visión por computador, modelos de Machine Learning y proyectos freelance a medida.
           </p>
 
+          <div class="hero-stats">
+            <div class="h-stat">
+              <strong data-count="96.27" data-suffix="%">96,27%</strong>
+              <span data-i18n="hs1">Recall en fraude financiero</span>
+            </div>
+            <div class="h-stat">
+              <strong data-count="590" data-suffix="k+">590k+</strong>
+              <span data-i18n="hs2">Transacciones modeladas</span>
+            </div>
+            <div class="h-stat">
+              <strong>ES · EN · FR</strong>
+              <span data-i18n="hs3">Español e Inglés nativos · Francés B2</span>
+            </div>
+          </div>
+
           <div class="hero-actions">
-            <a href="assets/Diego_Gijon_Fernandez_CV.pdf" download class="btn-primary" data-i18n="cta_cv">↓ Descargar CV (PDF)</a>
-            <a href="https://www.fiverr.com/diegogijonferna" target="_blank" rel="noopener" class="btn-ghost" data-i18n="cta_fiverr">Contratar en Fiverr ↗</a>
+            <a href="assets/Diego_Gijon_Fernandez_CV.pdf" download class="btn-primary magnetic" data-i18n="cta_cv">↓ Descargar CV (PDF)</a>
+            <a href="https://www.fiverr.com/diegogijonferna" target="_blank" rel="noopener" class="btn-ghost magnetic" data-i18n="cta_fiverr">Contratar en Fiverr ↗</a>
             <a href="https://github.com/DiegoGijonFernandez" target="_blank" rel="noopener" class="lnk">GitHub ↗</a>
             <a href="https://www.linkedin.com/in/diegogijonfernandez" target="_blank" rel="noopener" class="lnk">LinkedIn ↗</a>
           </div>
@@ -101,8 +116,8 @@
         <div class="portrait-stage" aria-label="Retrato de Diego Gijón Fernández">
           <img src="assets/portrait-color.jpg" alt="Diego Gijón Fernández" class="portrait-img" />
           <div class="portrait-badge">
-            <span><span class="status-dot"></span><span data-i18n="badge_avail">OPEN TO NEW CHALLENGES</span></span>
-            <span>ES · EN NATIVO · FR B2</span>
+            <span><span class="status-dot"></span><span data-i18n="badge_avail">Disponible para nuevos retos</span></span>
+            <span>ES · EN Nativo · FR B2</span>
           </div>
         </div>
       </div>
@@ -110,8 +125,8 @@
 
     <!-- SECTION 1: ENTERPRISE LLM & AGENTIC AI -->
     <section id="agentes" class="band" data-r>
-      <div class="eyebrow"><span class="dot blue"></span> <span data-i18n="s1_eye">01 · ARQUITECTURAS AGÉNTICAS &amp; LLMS EN PRODUCCIÓN</span></div>
-      <h2 class="wave" data-i18n-wave="s1_title">AGENTES QUE ORQUESTAN DATOS REALES</h2>
+      <div class="eyebrow"><span class="dot blue"></span> <span data-i18n="s1_eye">Arquitecturas agénticas y LLMs en producción</span></div>
+      <h2 class="wave" data-i18n-wave="s1_title">Agentes que orquestan datos reales</h2>
       <p class="lead" data-i18n="s1_lead">
         De la investigación a entornos corporativos: diseño flujos multi-agente con recuperación contextual (RAG), servidores MCP, modelos Hugging Face ajustados y despliegue cloud en Azure y Databricks.
       </p>
@@ -126,7 +141,7 @@
       <div class="split">
         <div>
           <div class="kpi-big" id="agentMetric">Azure + RAG</div>
-          <h3 id="agentRole" style="font-family:var(--disp);font-size:26px;margin:10px 0 8px;">AI Operations Strategist — Nordex Group</h3>
+          <h3 id="agentRole" style="font-family:var(--disp);font-size:28px;margin:10px 0 8px;">AI Operations Strategist — Nordex Group</h3>
           <p id="agentDesc" style="color:var(--soft);margin-bottom:18px;">
             Construcción de soluciones LLM empresariales con modelos Hugging Face fine-tuneados, pipelines Transformer propios, orquestación agéntica con ClaudeCode + Azure AI Foundry y conexiones de datos en Databricks.
           </p>
@@ -134,18 +149,18 @@
           <div class="bars" id="agentBars">
             <div class="bar-row">
               <span>Orquestación</span>
-              <div class="bar-track"><div class="bar-fill" style="width:94%;background:var(--blue)"></div></div>
-              <span class="bar-num">94%</span>
+              <div class="bar-track"><div class="bar-fill" style="width:95%;background:var(--blue)"></div></div>
+              <span class="bar-num">95%</span>
             </div>
             <div class="bar-row">
               <span>RAG / Vector</span>
-              <div class="bar-track"><div class="bar-fill" style="width:92%;background:var(--cyan)"></div></div>
-              <span class="bar-num">92%</span>
+              <div class="bar-track"><div class="bar-fill" style="width:93%;background:var(--cyan)"></div></div>
+              <span class="bar-num">93%</span>
             </div>
             <div class="bar-row">
               <span>Cloud / APIs</span>
-              <div class="bar-track"><div class="bar-fill" style="width:90%;background:var(--yellow)"></div></div>
-              <span class="bar-num">90%</span>
+              <div class="bar-track"><div class="bar-fill" style="width:92%;background:var(--yellow)"></div></div>
+              <span class="bar-num">92%</span>
             </div>
           </div>
 
@@ -158,16 +173,16 @@
           </div>
         </div>
 
-        <div class="canvas-card">
+        <div class="canvas-card spotlight">
           <div class="canvas-head">
-            <span id="agentGraphTitle">PIPELINE EN VIVO · NORDEX ENTERPRISE LLM</span>
-            <span style="color:var(--cyan);">● STREAMING FLOW</span>
+            <span id="agentGraphTitle">Pipeline en vivo · Nordex Enterprise LLM</span>
+            <span style="color:var(--cyan);">● 142 ms · Top-k=6</span>
           </div>
           <div class="canvas-wrap">
-            <canvas id="agentCanvas" width="640" height="380"></canvas>
+            <canvas id="agentCanvas" width="640" height="390"></canvas>
           </div>
           <div class="fraud-readout" id="agentTrace">
-            <span>TRACE: Query → Router → Vector Index (top-k=6) → Tool Call → Grounded Response</span>
+            <span>Trace: Query → Azure AI Foundry → Fine-tuned HF + RAG → Databricks → Grounded Output</span>
           </div>
         </div>
       </div>
@@ -175,8 +190,8 @@
 
     <!-- SECTION 2: DORSAI COMPUTER VISION & OCR -->
     <section id="vision" class="band" data-r>
-      <div class="eyebrow"><span class="dot"></span> <span data-i18n="s2_eye">02 · TFM · VISIÓN POR COMPUTADOR &amp; OCR</span></div>
-      <h2 class="wave" data-i18n-wave="s2_title">DORSAI: LECTURA DE DORSALES EN MOVIMIENTO</h2>
+      <div class="eyebrow"><span class="dot"></span> <span data-i18n="s2_eye">TFM · Visión por computador y OCR</span></div>
+      <h2 class="wave" data-i18n-wave="s2_title">dorsAI: lectura de dorsales en movimiento</h2>
       <p class="lead" data-i18n="s2_lead">
         Trabajo Fin de Máster en IA y Cloud Computing (UNIR): pipeline automatizado extremo a extremo que combina cajas delimitadoras orientadas (YOLOv8/v11 OBB), corrección de perspectiva OpenCV y PaddleOCR.
       </p>
@@ -189,13 +204,13 @@
       </div>
 
       <div class="split">
-        <div class="canvas-card">
+        <div class="canvas-card spotlight">
           <div class="canvas-head">
-            <span>INSPECTOR OBB + PADDLEOCR</span>
-            <span id="visionMeta" style="color:var(--yellow);">BIB #4821 · θ = -18.4°</span>
+            <span>Inspector OBB + PaddleOCR</span>
+            <span id="visionMeta" style="color:var(--yellow);">Bib #4821 · θ = -18.4°</span>
           </div>
           <div class="canvas-wrap">
-            <canvas id="visionCanvas" width="640" height="400"></canvas>
+            <canvas id="visionCanvas" width="640" height="410"></canvas>
           </div>
         </div>
 
@@ -208,22 +223,22 @@
           <div class="bars" id="visionBars">
             <div class="bar-row">
               <span>YOLOv11 OBB</span>
-              <div class="bar-track"><div class="bar-fill" style="width:98%;background:var(--blue)"></div></div>
+              <div class="bar-track"><div class="bar-fill" style="width:98.2%;background:var(--blue)"></div></div>
               <span class="bar-num">98,2%</span>
             </div>
             <div class="bar-row">
               <span>Warp OpenCV</span>
-              <div class="bar-track"><div class="bar-fill" style="width:96%;background:var(--cyan)"></div></div>
+              <div class="bar-track"><div class="bar-fill" style="width:96.4%;background:var(--cyan)"></div></div>
               <span class="bar-num">96,4%</span>
             </div>
             <div class="bar-row">
               <span>PaddleOCR</span>
-              <div class="bar-track"><div class="bar-fill" style="width:97%;background:var(--yellow)"></div></div>
+              <div class="bar-track"><div class="bar-fill" style="width:97.8%;background:var(--yellow)"></div></div>
               <span class="bar-num">97,8%</span>
             </div>
             <div class="bar-row">
               <span>Post-filtro</span>
-              <div class="bar-track"><div class="bar-fill" style="width:99%;background:var(--red)"></div></div>
+              <div class="bar-track"><div class="bar-fill" style="width:99.1%;background:var(--red)"></div></div>
               <span class="bar-num">99,1%</span>
             </div>
           </div>
@@ -248,30 +263,30 @@
 
     <!-- SECTION 3: FRAUD DETECTION CLASSIFIER -->
     <section id="fraude" class="band" data-r>
-      <div class="eyebrow"><span class="dot red"></span> <span data-i18n="s3_eye">03 · MACHINE LEARNING FINANCIERO · RISK ANALYTICS</span></div>
-      <h2 class="wave" data-i18n-wave="s3_title">INTENTA COLARLE UNA TRANSACCIÓN</h2>
+      <div class="eyebrow"><span class="dot red"></span> <span data-i18n="s3_eye">Machine Learning financiero · Risk Analytics</span></div>
+      <h2 class="wave" data-i18n-wave="s3_title">Intenta colarle una transacción</h2>
       <p class="lead" data-i18n="s3_lead">
         Clasificador supervisado Random Forest entrenado sobre más de 590.000 registros altamente desbalanceados (1,2% de fraude), optimizado para maximizar el recall bajo cumplimiento FCA y minimización de datos GDPR.
       </p>
 
       <div class="pipe-4">
         <div class="pipe-col">
-          <div class="pipe-step">01 · PREPARAR</div>
+          <div class="pipe-step">Preparar</div>
           <h3 data-i18n="p1_h">590k+ registros</h3>
           <p data-i18n="p1_p">Limpieza de datos, ingeniería de variables temporales y selección de features con Pandas y Scikit-Learn.</p>
         </div>
         <div class="pipe-col">
-          <div class="pipe-step">02 · BALANCEAR</div>
+          <div class="pipe-step">Balancear</div>
           <h3 data-i18n="p2_h">1,2% fraude real</h3>
           <p data-i18n="p2_p">Pesos balanceados de clase (balanced class weighting) para evitar que el modelo ignore la clase minoritaria.</p>
         </div>
         <div class="pipe-col">
-          <div class="pipe-step">03 · DETECTAR</div>
+          <div class="pipe-step">Detectar</div>
           <h3 data-i18n="p3_h">96,27% Recall</h3>
           <p data-i18n="p3_p">Ensemble Random Forest calibrado para atrapar casi la totalidad de operaciones fraudulentas en milisegundos.</p>
         </div>
         <div class="pipe-col">
-          <div class="pipe-step">04 · CUMPLIR</div>
+          <div class="pipe-step">Cumplir</div>
           <h3 data-i18n="p4_h">FCA &amp; GDPR</h3>
           <p data-i18n="p4_p">Trazabilidad de decisiones, minimización de PII y umbrales auditables para cumplimiento normativo.</p>
         </div>
@@ -279,9 +294,9 @@
 
       <div class="split">
         <div>
-          <h3 style="font-family:var(--disp);font-size:28px;text-transform:uppercase;margin-bottom:10px;" data-i18n="f_sim_h">Mapa interactivo de riesgo</h3>
+          <h3 style="font-family:var(--disp);font-size:30px;margin-bottom:10px;" data-i18n="f_sim_h">Mapa interactivo de riesgo</h3>
           <p style="color:var(--soft);" data-i18n="f_sim_p">
-            Haz clic en cualquier punto del relieve (hora del día × importe) para lanzar una transacción sintética y ver si el modelo la bloquea. Ajusta el umbral de decisión para explorar el compromiso recall/precisión.
+            Mueve el ratón o haz clic sobre cualquier punto del relieve (hora del día × importe) para lanzar una transacción sintética y ver si el modelo la bloquea. Ajusta el umbral para explorar el compromiso recall/precisión.
           </p>
 
           <div class="slider-row">
@@ -309,39 +324,50 @@
           </div>
         </div>
 
-        <div class="canvas-card">
+        <div class="canvas-card spotlight">
           <div class="canvas-head">
-            <span data-i18n="f_canvas_h">SUPERFICIE DE RIESGO · CLIC PARA PROBAR</span>
-            <span style="color:var(--yellow);">RANDOM FOREST</span>
+            <span data-i18n="f_canvas_h">Superficie de riesgo · Hover o clic para probar</span>
+            <span style="color:var(--yellow);">Random Forest</span>
           </div>
           <div class="canvas-wrap">
             <canvas id="fraudCanvas" width="640" height="390"></canvas>
           </div>
           <div class="fraud-readout" id="fraudReadout">
             <span>TX: 03:15 · €2.480 · Score: <strong>0.89</strong></span>
-            <span class="verdict-flag fraud">BLOQUEADA (FRAUDE)</span>
+            <span class="verdict-flag fraud">Bloqueada (Fraude)</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3.5: FREELANCE SERVICES (FIVERR & MALT) -->
+    <!-- SECTION 4: FREELANCE SERVICES (FIVERR & MALT) -->
     <section id="freelance" class="band" data-r>
-      <div class="eyebrow"><span class="dot"></span> <span data-i18n="fl_eye">FREELANCE · FIVERR &amp; MALT</span></div>
+      <div class="eyebrow"><span class="dot"></span> <span data-i18n="fl_eye">Freelance · Fiverr &amp; Malt</span></div>
       <h2 class="wave" data-i18n-wave="fl_title">Servicios freelance para empresas y clientes</h2>
       <p class="lead" data-i18n="fl_lead">
-        Además de mi trabajo como ingeniero de IA, desarrollo webs a medida, chatbots/agentes IA y automatizaciones en Python por encargo para pymes, clínicas y startups con contratación directa en Fiverr y Malt.
+        Además de mi trabajo como ingeniero de IA, desarrollo webs a medida, chatbots/agentes IA y automatizaciones en Python por encargo para pymes, clínicas y startups con contratación directa y pago protegido en Fiverr y Malt.
       </p>
 
       <div class="hero-actions" style="margin-top:24px;margin-bottom:32px;">
-        <a href="https://www.fiverr.com/diegogijonferna" target="_blank" rel="noopener" class="btn-primary" data-i18n="fl_btn_fiverr">Contratar en Fiverr ↗</a>
-        <a href="https://www.malt.com/profile/diegogijonfernandez" target="_blank" rel="noopener" class="btn-ghost" data-i18n="fl_btn_malt">Ver perfil en Malt ↗</a>
+        <a href="https://www.fiverr.com/diegogijonferna" target="_blank" rel="noopener" class="btn-primary magnetic" data-i18n="fl_btn_fiverr">Contratar en Fiverr ↗</a>
+        <a href="https://www.malt.com/profile/diegogijonfernandez" target="_blank" rel="noopener" class="btn-ghost magnetic" data-i18n="fl_btn_malt">Ver perfil en Malt ↗</a>
       </div>
 
       <div class="proj-grid" style="margin-top:0;">
-        <article class="proj-card">
+        <article class="proj-card spotlight">
           <div>
-            <span class="proj-tag">FIVERR GIG · WEB DEVELOPMENT</span>
+            <div class="svc-visual">
+              <svg viewBox="0 0 280 64" fill="none" aria-hidden="true">
+                <rect x="4" y="6" width="164" height="52" rx="6" stroke="#19D3FF" stroke-opacity="0.65" stroke-width="1.5" fill="rgba(18,14,22,0.5)"/>
+                <circle cx="16" cy="15" r="2.5" fill="#FF3D14"/><circle cx="25" cy="15" r="2.5" fill="#FFE500"/><circle cx="34" cy="15" r="2.5" fill="#22c55e"/>
+                <rect x="14" y="25" width="76" height="8" rx="2" fill="#ffffff" fill-opacity="0.85"/>
+                <rect x="14" y="38" width="54" height="5" rx="2" fill="#c9c0ce" fill-opacity="0.5"/>
+                <rect x="104" y="24" width="52" height="26" rx="4" fill="#5564FF" fill-opacity="0.45" stroke="#5564FF"/>
+                <rect x="184" y="10" width="90" height="44" rx="6" stroke="#ffffff" stroke-opacity="0.22" fill="rgba(18,14,22,0.4)"/>
+                <text x="229" y="37" text-anchor="middle" fill="#19D3FF" font-family="monospace" font-size="11" font-weight="700">99 SEO / UX</text>
+              </svg>
+            </div>
+            <span class="proj-tag">Fiverr Gig · Web Development</span>
             <h3 data-i18n="sv1_h">Webs y landing pages a medida</h3>
             <p data-i18n="sv1_p">Sitios rápidos, claros y adaptados a móvil en React, Next.js o HTML/CSS limpio, enfocados a captar clientes y bien estructurados para SEO local y técnico.</p>
           </div>
@@ -353,9 +379,21 @@
           </div>
         </article>
 
-        <article class="proj-card">
+        <article class="proj-card spotlight">
           <div>
-            <span class="proj-tag">FIVERR GIG · AI AGENTS &amp; RAG</span>
+            <div class="svc-visual v2">
+              <svg viewBox="0 0 280 64" fill="none" aria-hidden="true">
+                <rect x="8" y="20" width="64" height="24" rx="6" stroke="#5564FF" fill="rgba(18,14,22,0.6)"/>
+                <text x="40" y="36" text-anchor="middle" fill="#fff" font-family="monospace" font-size="10">Prompt</text>
+                <path d="M72 32 H108" stroke="#19D3FF" stroke-width="1.8" stroke-dasharray="4 3"/>
+                <rect x="108" y="14" width="68" height="36" rx="8" stroke="#19D3FF" fill="rgba(25,211,255,0.14)"/>
+                <text x="142" y="36" text-anchor="middle" fill="#19D3FF" font-family="monospace" font-size="10" font-weight="700">RAG + MCP</text>
+                <path d="M176 32 H208" stroke="#FFE500" stroke-width="1.8" stroke-dasharray="4 3"/>
+                <rect x="208" y="20" width="64" height="24" rx="6" stroke="#FFE500" fill="rgba(18,14,22,0.6)"/>
+                <text x="240" y="36" text-anchor="middle" fill="#FFE500" font-family="monospace" font-size="10">CRM 24/7</text>
+              </svg>
+            </div>
+            <span class="proj-tag">Fiverr Gig · AI Agents &amp; RAG</span>
             <h3 data-i18n="sv2_h">Agentes de IA, chatbots y sistemas RAG</h3>
             <p data-i18n="sv2_p">Asistentes conectados a tus documentos, bases de datos o citas para atender clientes 24/7, responder con fuentes citadas y ejecutar acciones en tu CRM.</p>
           </div>
@@ -367,9 +405,21 @@
           </div>
         </article>
 
-        <article class="proj-card">
+        <article class="proj-card spotlight">
           <div>
-            <span class="proj-tag">FIVERR GIG · AUTOMATION</span>
+            <div class="svc-visual v3">
+              <svg viewBox="0 0 280 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="14" stroke="#FFE500" stroke-width="1.8" fill="rgba(18,14,22,0.6)"/>
+                <text x="32" y="36" text-anchor="middle" fill="#FFE500" font-family="monospace" font-size="10">API</text>
+                <path d="M46 32 C84 10, 108 54, 140 32 C172 10, 198 54, 234 32" stroke="url(#gPipe)" stroke-width="2.2" fill="none"/>
+                <circle cx="140" cy="32" r="15" stroke="#FF3D14" stroke-width="1.8" fill="rgba(255,61,20,0.14)"/>
+                <text x="140" y="36" text-anchor="middle" fill="#fff" font-family="monospace" font-size="9" font-weight="700">ETL</text>
+                <circle cx="248" cy="32" r="14" stroke="#19D3FF" stroke-width="1.8" fill="rgba(18,14,22,0.6)"/>
+                <text x="248" y="36" text-anchor="middle" fill="#19D3FF" font-family="monospace" font-size="9">AUTO</text>
+                <defs><linearGradient id="gPipe" x1="46" y1="32" x2="234" y2="32"><stop stop-color="#FFE500"/><stop offset="1" stop-color="#19D3FF"/></linearGradient></defs>
+              </svg>
+            </div>
+            <span class="proj-tag">Fiverr Gig · Automation</span>
             <h3 data-i18n="sv3_h">Automatización con Python, APIs e IA</h3>
             <p data-i18n="sv3_p">Scripts, integraciones de APIs, extracción de datos y pipelines automáticos para eliminar tareas repetitivas en operaciones, finanzas o reportes.</p>
           </div>
@@ -381,9 +431,20 @@
           </div>
         </article>
 
-        <article class="proj-card">
+        <article class="proj-card spotlight">
           <div>
-            <span class="proj-tag">FIVERR GIG · SAAS &amp; FULL-STACK</span>
+            <div class="svc-visual v4">
+              <svg viewBox="0 0 280 64" fill="none" aria-hidden="true">
+                <rect x="8" y="8" width="264" height="48" rx="7" stroke="rgba(255,255,255,0.22)" fill="rgba(18,14,22,0.55)"/>
+                <rect x="20" y="36" width="22" height="12" rx="2" fill="#5564FF"/>
+                <rect x="48" y="26" width="22" height="22" rx="2" fill="#19D3FF"/>
+                <rect x="76" y="18" width="22" height="30" rx="2" fill="#FFE500"/>
+                <rect x="104" y="22" width="22" height="26" rx="2" fill="#FF3D14"/>
+                <rect x="144" y="18" width="114" height="10" rx="3" fill="rgba(255,255,255,0.14)"/>
+                <rect x="144" y="34" width="84" height="8" rx="3" fill="rgba(25,211,255,0.28)"/>
+              </svg>
+            </div>
+            <span class="proj-tag">Fiverr Gig · SaaS &amp; Full-Stack</span>
             <h3 data-i18n="sv4_h">Aplicaciones full-stack y MVPs SaaS</h3>
             <p data-i18n="sv4_p">Desarrollo completo de productos web con frontend en React y backend en Python/FastAPI listos para lanzar, validar con usuarios y escalar.</p>
           </div>
@@ -397,10 +458,10 @@
       </div>
     </section>
 
-    <!-- SECTION 4: INTERACTIVE LAB (PLAYABLE PONG NEAT + PROJECTS) -->
+    <!-- SECTION 5: INTERACTIVE LAB (PLAYABLE PONG NEAT + PROJECTS) -->
     <section id="lab" class="band" data-r>
-      <div class="eyebrow"><span class="dot yellow"></span> <span data-i18n="s4_eye">04 · LABORATORIO INTERACTIVO &amp; PROYECTOS I+D</span></div>
-      <h2 class="wave" data-i18n-wave="s4_title">¿TE ATREVES A JUGAR CONTRA MI RED NEURONAL?</h2>
+      <div class="eyebrow"><span class="dot yellow"></span> <span data-i18n="s4_eye">Laboratorio interactivo y proyectos</span></div>
+      <h2 class="wave" data-i18n-wave="s4_title">¿Te atreves a jugar contra mi red neuronal?</h2>
       <p class="lead" data-i18n="s4_lead">
         En <strong>Pong AI Evolution</strong> diseñé un agente autónomo con el algoritmo evolutivo NEAT que evoluciona topologías neuronales sin backpropagation. Aquí puedes ver su red disparando en tiempo real o enfrentarte directamente a ella.
       </p>
@@ -412,18 +473,18 @@
             <button class="pill" id="btnPongPlay" type="button" data-i18n="pong_play">Juega tú (ratón / ↑↓)</button>
           </div>
           <div class="pong-stats">
-            <span>GEN: <strong id="pongGen">14</strong></span>
-            <span>SCORE: <strong id="pongScore">0 — 0</strong></span>
-            <span>FITNESS: <strong id="pongFit">942</strong></span>
+            <span>Gen: <strong id="pongGen">14</strong></span>
+            <span>Score: <strong id="pongScore">0 — 0</strong></span>
+            <span>Fitness: <strong id="pongFit">942</strong></span>
           </div>
         </div>
         <canvas id="pongCanvas" width="960" height="360"></canvas>
       </div>
 
       <div class="proj-grid">
-        <article class="proj-card">
+        <article class="proj-card spotlight">
           <div>
-            <span class="proj-tag">CLIENTE FREELANCE · EN PRODUCCIÓN</span>
+            <span class="proj-tag">Cliente freelance · En producción</span>
             <h3>Solsona Consultoría</h3>
             <p data-i18n="pr_solsona">Web corporativa completa desarrollada para consultoría independiente de seguridad alimentaria, calidad y medio ambiente en Granada (ISO 22000, FSSC 22000, BRCGS, IFS, APPCC).</p>
           </div>
@@ -435,9 +496,9 @@
           </div>
         </article>
 
-        <article class="proj-card">
+        <article class="proj-card spotlight">
           <div>
-            <span class="proj-tag">EDGE AI &amp; IOT · HEALTHCARE</span>
+            <span class="proj-tag">Edge AI &amp; IoT · Healthcare</span>
             <h3 data-i18n="pr1_h">Assistive Care Device for Dementia</h3>
             <p data-i18n="pr1_p">Sistema IoT con visión por computador en tiempo real para prevención de incendios domésticos en personas con demencia, enviando alertas BLE con feedback háptico y sonoro a una pulsera wearable.</p>
           </div>
@@ -446,9 +507,9 @@
           </div>
         </article>
 
-        <article class="proj-card">
+        <article class="proj-card spotlight">
           <div>
-            <span class="proj-tag">FULL-STACK LLM APP</span>
+            <span class="proj-tag">Full-Stack LLM App</span>
             <h3 data-i18n="pr2_h">Agentic Comedic Chatbot</h3>
             <p data-i18n="pr2_p">Aplicación web conversacional full-stack integrada con la API de OpenAI: gestión de estado por hilos, streaming asíncrono de baja latencia e ingeniería de system prompts.</p>
           </div>
@@ -460,9 +521,9 @@
           </div>
         </article>
 
-        <article class="proj-card">
+        <article class="proj-card spotlight">
           <div>
-            <span class="proj-tag">VISION-LLM + ANPR</span>
+            <span class="proj-tag">Vision-LLM + ANPR</span>
             <h3 data-i18n="pr3_h">LLM + YOLO Number Plate Detector</h3>
             <p data-i18n="pr3_p">Framework extremo a extremo de reconocimiento automático de matrículas que combina detección en tiempo real con YOLO fine-tuneado y refinamiento contextual mediante Vision-LLMs.</p>
           </div>
@@ -474,10 +535,10 @@
           </div>
         </article>
 
-        <article class="proj-card">
+        <article class="proj-card spotlight">
           <div>
-            <span class="proj-tag">BIOINFORMATICS &amp; CLINICAL ML</span>
-            <h3 data-i18n="pr4_h">Predicción Clínica en Cáncer de Mama</h3>
+            <span class="proj-tag">Bioinformatics &amp; Clinical ML</span>
+            <h3 data-i18n="pr4_h">Predicción clínica en cáncer de mama</h3>
             <p data-i18n="pr4_p">Modelado multivariante sobre variables clínicas para predecir la respuesta patológica completa (RCP) en pacientes oncológicas, uniendo mi base en Ingeniería de la Salud con Data Mining.</p>
           </div>
           <div>
@@ -490,14 +551,14 @@
       </div>
     </section>
 
-    <!-- SECTION 5: STICKY ODOMETER TIMELINE -->
+    <!-- SECTION 6: STICKY ODOMETER TIMELINE -->
     <section id="trayectoria" class="band" data-r>
-      <div class="eyebrow"><span class="dot blue"></span> <span data-i18n="s5_eye">05 · TRAYECTORIA &amp; FORMACIÓN</span></div>
-      <h2 class="wave" data-i18n-wave="s5_title">DE BIOINFORMÁTICA A IA EN PRODUCCIÓN</h2>
+      <div class="eyebrow"><span class="dot blue"></span> <span data-i18n="s5_eye">Trayectoria y formación</span></div>
+      <h2 class="wave" data-i18n-wave="s5_title">De Bioinformática a IA en producción</h2>
 
       <div class="timeline-grid">
         <div class="odo-sticky">
-          <div class="odo-label" data-i18n="odo_lbl">AÑO EN FOCO</div>
+          <div class="odo-label" data-i18n="odo_lbl">Año en foco</div>
           <div class="odometer" id="odometer" aria-live="polite">
             <div class="odo-col"><div class="odo-strip" data-digit="0"></div></div>
             <div class="odo-col"><div class="odo-strip" data-digit="1"></div></div>
@@ -510,50 +571,50 @@
         </div>
 
         <div class="milestones" id="milestones">
-          <article class="ms" data-year="2026">
-            <div class="ms-meta"><span>OCT 2026 — ACTUALIDAD</span><span>NAVARRA, ESPAÑA</span></div>
+          <article class="ms active-ms" data-year="2026">
+            <div class="ms-meta"><span>Oct 2026 — Actualidad</span><span>Navarra, España</span></div>
             <h3>AI Operations Strategist</h3>
             <div class="ms-org">Nordex Group</div>
             <p data-i18n="ms1">Diseño de soluciones LLM corporativas con Hugging Face y pipelines Transformer propios; flujos agénticos con ClaudeCode, Azure AI Foundry y RAG; y conexiones de pipelines de datos en Databricks.</p>
           </article>
 
           <article class="ms" data-year="2026">
-            <div class="ms-meta"><span>MAR 2026 — JUN 2026</span><span>MADRID, ESPAÑA</span></div>
+            <div class="ms-meta"><span>Mar 2026 — Jun 2026</span><span>Madrid, España</span></div>
             <h3>AI Engineer Intern</h3>
             <div class="ms-org">CreativeData</div>
             <p data-i18n="ms2">Desarrollo de workflows agénticos con LangGraph, MCP y RAG integrando orquestación de herramientas y recuperación de contexto. Pipelines de embeddings con bases vectoriales, APIs REST y Microsoft Azure.</p>
           </article>
 
           <article class="ms" data-year="2026">
-            <div class="ms-meta"><span>2025 — 2026</span><span>MÁSTER OFICIAL</span></div>
+            <div class="ms-meta"><span>2025 — 2026</span><span>Máster oficial</span></div>
             <h3 data-i18n="ms3_h">MSc in Artificial Intelligence &amp; Cloud Computing</h3>
             <div class="ms-org">UNIR</div>
             <p data-i18n="ms3">Especialización en diseño, entrenamiento y despliegue de modelos ML/DL (PyTorch, TensorFlow) y arquitecturas cloud (Azure, AWS). TFM: dorsAI, detección y lectura automática de dorsales con YOLO + PaddleOCR.</p>
           </article>
 
           <article class="ms" data-year="2025">
-            <div class="ms-meta"><span>OCT 2025 — MAR 2026</span><span>MÁLAGA, ESPAÑA</span></div>
+            <div class="ms-meta"><span>Oct 2025 — Mar 2026</span><span>Málaga, España</span></div>
             <h3>Software Engineer — Full Stack / Data Investigation</h3>
             <div class="ms-org">Universidad de Málaga</div>
             <p data-i18n="ms4">Desarrollo de herramientas impulsadas por LLMs y agentes autónomos de IA para evaluación en Espacios de Datos federados, combinando backends Python de alto rendimiento con frameworks de IA.</p>
           </article>
 
           <article class="ms" data-year="2025">
-            <div class="ms-meta"><span>ABR 2025 — JUN 2025</span><span>MÁLAGA · NOTA 10/10</span></div>
+            <div class="ms-meta"><span>Abr 2025 — Jun 2025</span><span>Málaga · Nota 10/10</span></div>
             <h3>AI / Software Engineering Intern</h3>
             <div class="ms-org">Decentralized Security</div>
             <p data-i18n="ms5">Desarrollo de redes neuronales para Machine Learning y analítica de ciberseguridad. Evaluación académica con distinción máxima (10/10).</p>
           </article>
 
           <article class="ms" data-year="2024">
-            <div class="ms-meta"><span>2024 — 2025</span><span>LIVERPOOL, REINO UNIDO</span></div>
+            <div class="ms-meta"><span>2024 — 2025</span><span>Liverpool, Reino Unido</span></div>
             <h3 data-i18n="ms6_h">Computer Science &amp; Software Engineering (Exchange)</h3>
             <div class="ms-org">Liverpool John Moores University</div>
             <p data-i18n="ms6">Estancia internacional centrada en Machine Learning, flujos agénticos (LangGraph, RAG, MCP), Hugging Face, bases de datos vectoriales, Java y arquitecturas RESTful.</p>
           </article>
 
           <article class="ms" data-year="2021">
-            <div class="ms-meta"><span>2021 — 2025</span><span>MÁLAGA, ESPAÑA</span></div>
+            <div class="ms-meta"><span>2021 — 2025</span><span>Málaga, España</span></div>
             <h3 data-i18n="ms7_h">Grado en Ingeniería de la Salud (Bioinformática)</h3>
             <div class="ms-org">Universidad de Málaga</div>
             <p data-i18n="ms7">Sólida formación en Python, R, SQL, análisis de datos y algoritmos de Machine Learning. TFG enfocado en diseño, entrenamiento y evaluación de arquitecturas de redes neuronales profundas.</p>
@@ -562,10 +623,10 @@
       </div>
     </section>
 
-    <!-- SECTION 6: FILTERABLE TECH STACK, CERTIFICATIONS & LANGUAGES -->
+    <!-- SECTION 7: FILTERABLE TECH STACK, CERTIFICATIONS & LANGUAGES -->
     <section id="stack" class="band" data-r>
-      <div class="eyebrow"><span class="dot"></span> <span data-i18n="s6_eye">06 · STACK TÉCNICO, CERTIFICACIONES E IDIOMAS</span></div>
-      <h2 class="wave" data-i18n-wave="s6_title">HERRAMIENTAS DEL DÍA A DÍA</h2>
+      <div class="eyebrow"><span class="dot"></span> <span data-i18n="s6_eye">Stack técnico, certificaciones e idiomas</span></div>
+      <h2 class="wave" data-i18n-wave="s6_title">Herramientas del día a día</h2>
 
       <div class="pills" id="stackPills">
         <button class="pill active" data-filter="all" data-i18n="st_all">Todo</button>
@@ -615,19 +676,19 @@
       </div>
     </section>
 
-    <!-- SECTION 7: CONTACT -->
+    <!-- SECTION 8: CONTACT -->
     <section id="contacto" class="band" data-r>
       <div class="contact-grid">
         <div>
-          <div class="eyebrow"><span class="dot red"></span> <span data-i18n="s7_eye">07 · CONTACTO DIRECTO</span></div>
+          <div class="eyebrow"><span class="dot red"></span> <span data-i18n="s7_eye">Contacto directo</span></div>
           <div class="att" id="attWord" aria-label="Hablamos"></div>
           <p class="lead" data-i18n="s7_lead">
-            Abierto a retos en IA Generativa, Sistemas Agénticos, Machine Learning e Ingeniería de Software en Madrid, híbrido, remoto o Europa.
+            Abierto a retos en IA Generativa, Sistemas Agénticos, Machine Learning e Ingeniería de Software en Madrid, híbrido, remoto o Europa, y proyectos freelance en Fiverr y Malt.
           </p>
           <a href="mailto:gijonfernandezdiego@gmail.com" class="contact-email lnk">gijonfernandezdiego@gmail.com</a>
           <div class="contact-links">
-            <button id="btnCopyEmail" class="btn-primary" type="button" data-i18n="btn_copy">Copiar correo</button>
-            <a href="https://www.fiverr.com/diegogijonferna" target="_blank" rel="noopener" class="btn-ghost" data-i18n="cta_fiverr">Contratar en Fiverr ↗</a>
+            <button id="btnCopyEmail" class="btn-primary magnetic" type="button" data-i18n="btn_copy">Copiar correo</button>
+            <a href="https://www.fiverr.com/diegogijonferna" target="_blank" rel="noopener" class="btn-ghost magnetic" data-i18n="cta_fiverr">Contratar en Fiverr ↗</a>
             <a href="https://www.malt.com/profile/diegogijonfernandez" target="_blank" rel="noopener" class="lnk">Malt ↗</a>
             <a href="assets/Diego_Gijon_Fernandez_CV.pdf" download class="lnk" data-i18n="cta_cv">↓ Descargar CV (PDF)</a>
             <a href="https://www.linkedin.com/in/diegogijonfernandez" target="_blank" rel="noopener" class="lnk">LinkedIn ↗</a>
@@ -647,7 +708,7 @@
     <div class="rap-head">
       <img src="assets/portrait-bw.jpg" alt="Diego Gijón Fernández" />
       <div>
-        <h2 style="font-size:clamp(28px,4vw,44px);margin-bottom:6px;">DIEGO GIJÓN FERNÁNDEZ</h2>
+        <h2 style="font-size:clamp(30px,4vw,46px);margin-bottom:6px;">Diego Gijón Fernández</h2>
         <p style="font-weight:600;margin-bottom:8px;" data-i18n="hero_role">AI &amp; ML Software Engineer · Nordex Group</p>
         <div style="display:flex;flex-wrap:wrap;gap:14px;font-size:14px;">
           <a href="mailto:gijonfernandezdiego@gmail.com" class="lnk">gijonfernandezdiego@gmail.com</a>
@@ -677,12 +738,12 @@
     </div>
 
     <div class="rap-sec">
-      <h3 data-i18n="r_proj">Proyectos destacados</h3>
+      <h3 data-i18n="r_proj">Proyectos destacados y Freelance</h3>
+      <div class="rap-row"><span class="rap-date">Freelance Client</span><div><strong>Solsona Consultoría</strong> — Production corporate website for food safety consultancy in Granada (<a href="https://mabel1972.github.io/" target="_blank" rel="noopener" class="lnk">mabel1972.github.io</a>).</div></div>
       <div class="rap-row"><span class="rap-date">Computer Vision</span><div><strong>dorsAI</strong> — Automated race number detection pipeline with YOLOv8/v11 OBB, OpenCV &amp; PaddleOCR.</div></div>
       <div class="rap-row"><span class="rap-date">Financial ML</span><div><strong>Fraud Detection Classifier</strong> — Random Forest on 590,000+ imbalanced transactions (1.2% fraud), <strong>96.27% Recall</strong>, FCA &amp; GDPR compliant.</div></div>
       <div class="rap-row"><span class="rap-date">Neuroevolution</span><div><strong>Pong AI Evolution</strong> — Autonomous NEAT agent evolving neural topologies without backpropagation.</div></div>
       <div class="rap-row"><span class="rap-date">Edge AI &amp; IoT</span><div><strong>Assistive Care Device for Dementia</strong> — Real-time CV domestic fire hazard detection + BLE haptic/audible wristband.</div></div>
-      <div class="rap-row"><span class="rap-date">Full-Stack LLM</span><div><strong>Agentic Comedic Chatbot</strong> — React + Node.js + OpenAI API low-latency streaming &amp; thread state.</div></div>
     </div>
 
     <div class="rap-sec" style="border-bottom:none;">
@@ -696,7 +757,7 @@
   </section>
 
   <footer>
-    <span>© 2026 Diego Gijón Fernández · Built with Python/AI passion</span>
+    <span>© 2026 Diego Gijón Fernández · AI &amp; ML Software Engineer</span>
     <a href="#top" class="lnk" data-i18n="back_top">Volver arriba ↑</a>
   </footer>
 
