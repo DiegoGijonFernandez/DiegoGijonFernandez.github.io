@@ -1,149 +1,617 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diego Gijón Fernández Web</title>
-    <link rel="stylesheet" href="css/estilos.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diego Gijón Fernández — AI &amp; ML Software Engineer</title>
+  <meta name="theme-color" content="#17121B" />
+  <meta name="description" content="AI &amp; ML Software Engineer en Nordex Group. Sistemas agénticos LLM (LangGraph, MCP, RAG, Azure AI Foundry), visión por computador (YOLO + OCR) y ML en producción." />
+
+  <!-- Open Graph / LinkedIn Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Diego Gijón Fernández — AI &amp; ML Software Engineer · Nordex Group" />
+  <meta property="og:description" content="Llevaba tiempo queriendo recopilar lo que construyo en IA, LLMs, Visión por Computador y ML interactivo: arquitecturas agénticas, dorsAI, fraude y NEAT jugable." />
+  <meta property="og:url" content="https://diegogijonfernandez.github.io/" />
+  <meta property="og:image" content="https://diegogijonfernandez.github.io/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Diego Gijón Fernández — AI &amp; ML Software Engineer" />
+  <meta name="twitter:description" content="Sistemas agénticos LLM, visión por computador (YOLO + OCR), detección de fraude y neuroevolución interactiva." />
+  <meta name="twitter:image" content="https://diegogijonfernandez.github.io/og.png" />
+
+  <!-- Inline SVG Favicon echoing the 4 heatmap bars -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2317121B'/%3E%3Crect x='12' y='24' width='7' height='28' rx='2' fill='%235564FF'/%3E%3Crect x='23' y='14' width='7' height='38' rx='2' fill='%2319D3FF'/%3E%3Crect x='34' y='20' width='7' height='32' rx='2' fill='%23FFE500'/%3E%3Crect x='45' y='10' width='7' height='42' rx='2' fill='%23FF3D14'/%3E%3C/svg%3E" />
+
+  <!-- Variable Editorial Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <!-- Menú de navegación -->
-    <nav>
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#sobremi">Sobre mí</a></li>
-            <li><a href="#servicios">Servicios</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
+  <div id="progress"></div>
+
+  <header id="nav">
+    <a href="#top" class="brand">Diego Gijón Fernández</a>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#agentes" data-i18n="nav_agents">Agentes LLM</a>
+      <a href="#vision" data-i18n="nav_vision">dorsAI</a>
+      <a href="#fraude" data-i18n="nav_fraud">Fraude</a>
+      <a href="#lab" data-i18n="nav_lab">Laboratorio</a>
+      <a href="#trayectoria" data-i18n="nav_timeline">Trayectoria</a>
+      <a href="#stack" data-i18n="nav_stack">Stack</a>
+      <a href="#contacto" data-i18n="nav_contact">Contacto</a>
     </nav>
+    <div class="nav-controls">
+      <button id="btnRapida" class="ctrl-btn" type="button">⚡ <span data-i18n="btn_fast">Versión rápida</span></button>
+      <button id="btnTheme" class="ctrl-btn" type="button" aria-label="Cambiar tema">☀️</button>
+      <button id="btnLang" class="ctrl-btn" type="button" aria-label="Switch language">EN</button>
+    </div>
+  </header>
 
-    <!-- Sección Inicio -->
-    <section id="inicio">
-        <h1>DIEGO GIJÓN</h1>
-        <p>#opentowork</p>
-    </section>
+  <!-- ==================== FULL INTERACTIVE EXPERIENCE ==================== -->
+  <main id="completa">
 
- <!-- Sección Sobre mí -->
-    <section id="sobremi">
-        <h2>Sobre mí</h2>
-        <div class="grid">
-            <img src="images/profile.jpg" alt="Foto de perfil de Diego" class="perfil">
-            <div>
-                <p>Soy un ingeniero bioinformático recientemente graduado, con sólida formación y experiencia en análisis de datos, bases de datos, programación y desarrollo web. Originario de Granada, he cursado la carrera de Ingeniería de la Salud en la Universidad de Málaga (UMA) y en la Liverpool John Moores University.</p>
-                <br>
-                <ul class="no-bullets">
-                    <li><i class="fas fa-check"></i> Dominio del Inglés y buen nivel de Francés </li>
-                    <li><i class="fas fa-check"></i> Destreza en Bases de datos </li>
-                    <li><i class="fas fa-check"></i> Experiencia en análisis de datos en R</li>
-                    <li><i class="fas fa-check"></i> Habilidades en programación orientada a objetos con Python y Java</li>
-                    <li><i class="fas fa-check"></i> Proyectos de Minería de Datos</li>
-                    <li><i class="fas fa-check"></i> Conocimientos en Machine Learning</li>
-                    <li><i class="fas fa-check"></i> Aptitudes en diseño web con HTML y CSS</li>
-                    <li><i class="fas fa-check"></i> Interés en aprender más sobre la Inteligencia Artificial </li>
-                </ul>
-            </div>
+    <!-- HERO -->
+    <section id="top" class="band hero">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> <span data-i18n="hero_eyebrow">PORTFOLIO INTERACTIVO · MADRID / EUROPA</span></div>
+          <h1>DIEGO<br />GIJÓN</h1>
+          <p class="hero-sub" data-i18n="hero_role">AI &amp; ML Software Engineer · Nordex Group</p>
+          <p class="hero-bio" data-i18n="hero_bio">
+            Ingeniero de IA con base en Bioinformática e Ingeniería del Software. Diseño sistemas agénticos con LLMs, pipelines de visión por computador y modelos de Machine Learning listos para producción.
+          </p>
+
+          <div class="hero-actions">
+            <a href="assets/Diego_Gijon_Fernandez_CV.pdf" download class="btn-primary" data-i18n="cta_cv">↓ Descargar CV (PDF)</a>
+            <a href="#contacto" class="btn-ghost" data-i18n="cta_talk">Hablemos →</a>
+            <a href="https://github.com/DiegoGijonFernandez" target="_blank" rel="noopener" class="lnk">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/diegogijonfernandez" target="_blank" rel="noopener" class="lnk">LinkedIn ↗</a>
+          </div>
+
+          <div class="quick-index">
+            <a href="#agentes" class="q-item">
+              <span class="q-num">01 / ENTERPRISE LLM</span>
+              <span class="q-title" data-i18n="q1_t">Sistemas Agénticos &amp; RAG</span>
+              <span class="q-desc" data-i18n="q1_d">Nordex Group · CreativeData · UMA</span>
+            </a>
+            <a href="#vision" class="q-item">
+              <span class="q-num">02 / MASTER'S THESIS</span>
+              <span class="q-title" data-i18n="q2_t">dorsAI · YOLOv8/v11 + OCR</span>
+              <span class="q-desc" data-i18n="q2_d">Detección orientada de dorsales en carrera</span>
+            </a>
+            <a href="#fraude" class="q-item">
+              <span class="q-num">03 / FINANCIAL ML</span>
+              <span class="q-title" data-i18n="q3_t">Fraude · 96,27% Recall</span>
+              <span class="q-desc" data-i18n="q3_d">590.000+ transacciones · simulador interactivo</span>
+            </a>
+            <a href="#lab" class="q-item">
+              <span class="q-num">04 / INTERACTIVE LAB</span>
+              <span class="q-title" data-i18n="q4_t">Pong NEAT Jugable &amp; IoT</span>
+              <span class="q-desc" data-i18n="q4_d">Neuroevolución en vivo + Edge AI</span>
+            </a>
+          </div>
         </div>
-    </section>
 
-
-    <!-- Sección Servicios -->
-    <section id="servicios">
-        <h2>Servicios</h2>
-        <div class="grid">
-            <div class="card">
-                <h3>Análisis de datos</h3>
-                <p>Procesamiento y análisis de datos.</p>
-            </div>
-            <div class="card">
-                <h3>Programación</h3>
-                <p>Creación de software personalizado.</p>
-            </div>
-            <div class="card">
-                <h3>Visualización de datos y  diseño web </h3>
-                <p>Generación de gráficos y visualizaciones interactivas.</p>
-            </div>
+        <div class="portrait-stage" aria-label="Retrato editorial de Diego Gijón Fernández">
+          <canvas id="portraitCanvas" width="440" height="586"></canvas>
+          <div class="portrait-badge">
+            <span><span class="status-dot"></span><span data-i18n="badge_avail">OPEN TO NEW CHALLENGES</span></span>
+            <span>ES · EN C1 · FR B2</span>
+          </div>
         </div>
+      </div>
     </section>
 
-   <!-- Botón y Sección Mis Hobbies -->
-    <section id="Mis Hobbies">
-        <button id="toggleButton">Más sobre mí</button>
-        <div id="hobbiesContent" class="hidden">
-            <h2>Más sobre mí</h2>
-            <div class="grid">
-                <div class="text">
-                    <p>
-                        Además de mi formación como ingeniero bioinformático, cultivo mi lado artístico a través de la producción musical y la creatividad.<br>
-                        Para terminar, me encanta hacer deporte y llevar a cabo una vida sana y productiva.
-                    </p>
-                </div>
-                <div class="video">
-                    <iframe 
-                        width="560" 
-                        height="315" 
-                        src="https://www.youtube.com/embed/iGNhOxpUs6c?si=-4pBeIgFosWF44MY" 
-                        title="YouTube video player" 
-                        frameborder="0" 
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                        referrerpolicy="strict-origin-when-cross-origin" 
-                        allowfullscreen>
-                    </iframe>
-                </div>
+    <!-- SECTION 1: ENTERPRISE LLM & AGENTIC AI -->
+    <section id="agentes" class="band" data-r>
+      <div class="eyebrow"><span class="dot blue"></span> <span data-i18n="s1_eye">01 · ARQUITECTURAS AGÉNTICAS &amp; LLMS EN PRODUCCIÓN</span></div>
+      <h2 class="wave" data-i18n-wave="s1_title">AGENTES QUE ORQUESTAN DATOS REALES</h2>
+      <p class="lead" data-i18n="s1_lead">
+        De la investigación a entornos corporativos: diseño flujos multi-agente con recuperación contextual (RAG), servidores MCP, modelos Hugging Face ajustados y despliegue cloud en Azure y Databricks.
+      </p>
+
+      <div class="pills" id="agentPills">
+        <button class="pill active" data-agent="nordex">Nordex · Azure AI Foundry</button>
+        <button class="pill" data-agent="creative">CreativeData · LangGraph &amp; MCP</button>
+        <button class="pill" data-agent="uma">UMA · Federated Data Spaces</button>
+        <button class="pill" data-agent="databricks">Databricks · ETL &amp; Embeddings</button>
+      </div>
+
+      <div class="split">
+        <div>
+          <div class="kpi-big" id="agentMetric">Azure + RAG</div>
+          <h3 id="agentRole" style="font-family:var(--disp);font-size:26px;margin:10px 0 8px;">AI Operations Strategist — Nordex Group</h3>
+          <p id="agentDesc" style="color:var(--soft);margin-bottom:18px;">
+            Construcción de soluciones LLM empresariales con modelos Hugging Face fine-tuneados, pipelines Transformer propios, orquestación agéntica con ClaudeCode + Azure AI Foundry y conexiones de datos en Databricks.
+          </p>
+
+          <div class="bars" id="agentBars">
+            <div class="bar-row">
+              <span>Orquestación</span>
+              <div class="bar-track"><div class="bar-fill" style="width:94%;background:var(--blue)"></div></div>
+              <span class="bar-num">94%</span>
             </div>
+            <div class="bar-row">
+              <span>RAG / Vector</span>
+              <div class="bar-track"><div class="bar-fill" style="width:92%;background:var(--cyan)"></div></div>
+              <span class="bar-num">92%</span>
+            </div>
+            <div class="bar-row">
+              <span>Cloud / APIs</span>
+              <div class="bar-track"><div class="bar-fill" style="width:90%;background:var(--yellow)"></div></div>
+              <span class="bar-num">90%</span>
+            </div>
+          </div>
+
+          <div class="chips" id="agentChips" style="margin-top:22px;">
+            <span class="chip">Azure AI Foundry</span>
+            <span class="chip">Hugging Face</span>
+            <span class="chip">RAG</span>
+            <span class="chip">ClaudeCode</span>
+            <span class="chip">Databricks</span>
+          </div>
         </div>
+
+        <div class="canvas-card">
+          <div class="canvas-head">
+            <span id="agentGraphTitle">PIPELINE EN VIVO · NORDEX ENTERPRISE LLM</span>
+            <span style="color:var(--cyan);">● STREAMING FLOW</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="agentCanvas" width="640" height="380"></canvas>
+          </div>
+          <div class="fraud-readout" id="agentTrace">
+            <span>TRACE: Query → Router → Vector Index (top-k=6) → Tool Call → Grounded Response</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- JavaScript -->
-    <script>
+    <!-- SECTION 2: DORSAI COMPUTER VISION & OCR -->
+    <section id="vision" class="band" data-r>
+      <div class="eyebrow"><span class="dot"></span> <span data-i18n="s2_eye">02 · TFM · VISIÓN POR COMPUTADOR &amp; OCR</span></div>
+      <h2 class="wave" data-i18n-wave="s2_title">DORSAI: LECTURA DE DORSALES EN MOVIMIENTO</h2>
+      <p class="lead" data-i18n="s2_lead">
+        Trabajo Fin de Máster en IA y Cloud Computing (UNIR): pipeline automatizado extremo a extremo que combina cajas delimitadoras orientadas (YOLOv8/v11 OBB), corrección de perspectiva OpenCV y PaddleOCR.
+      </p>
 
-    document.getElementById("toggleButton").addEventListener("click", function() {
-        const content = document.getElementById("hobbiesContent");
-        if (content.classList.contains("hidden")) {
-            content.classList.remove("hidden");
-            content.classList.add("visible");
-            this.textContent = "Cerrar";
-        } else {
-            content.classList.remove("visible");
-            content.classList.add("hidden");
-            this.textContent = "Más sobre mí";
-        }
-    });
-    </script>
+      <div class="pills" id="visionPills">
+        <button class="pill active" data-scene="0" data-i18n="v_p0">Caso 01 · Dorsal inclinado (18°)</button>
+        <button class="pill" data-scene="1" data-i18n="v_p1">Caso 02 · Multitud y oclusión</button>
+        <button class="pill" data-scene="2" data-i18n="v_p2">Caso 03 · Alta velocidad (blur)</button>
+        <button class="pill" data-scene="3" data-i18n="v_p3">Caso 04 · Contraluz extremo</button>
+      </div>
 
+      <div class="split">
+        <div class="canvas-card">
+          <div class="canvas-head">
+            <span>INSPECTOR OBB + PADDLEOCR</span>
+            <span id="visionMeta" style="color:var(--yellow);">BIB #4821 · θ = -18.4°</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="visionCanvas" width="640" height="400"></canvas>
+          </div>
+        </div>
 
-    <!-- Sección Contacto -->
-    <!-- Sección Contacto -->
-    <section id="contacto">
-        <h2>Contacto</h2>
-        <h3>Envíame tus dudas</h3>
-        <form action="https://formspree.io/f/xvggvdoz" method="POST">
-            <div class="itemform">
-                <label for="nombre">Nombre:</label>
-                <input type="text" id="nombre" name="name" minlength="2" maxlength="64" size="32" required>
+        <div>
+          <div class="kpi-big" id="visionConf">97,8%</div>
+          <p id="visionCaption" style="color:var(--soft);margin-bottom:18px;">
+            Las cajas orientadas (OBB) eliminan el ruido de fondo y corrigen la rotación del torso antes de pasar el recorte al reconocedor OCR, disparando la precisión en fotografía deportiva real.
+          </p>
+
+          <div class="bars" id="visionBars">
+            <div class="bar-row">
+              <span>YOLOv11 OBB</span>
+              <div class="bar-track"><div class="bar-fill" style="width:98%;background:var(--blue)"></div></div>
+              <span class="bar-num">98,2%</span>
             </div>
-            <div class="itemform">
-                <label for="email">Correo:</label>
-                <input type="email" id="email" name="email" minlength="10" maxlength="128" size="32" required>
+            <div class="bar-row">
+              <span>Warp OpenCV</span>
+              <div class="bar-track"><div class="bar-fill" style="width:96%;background:var(--cyan)"></div></div>
+              <span class="bar-num">96,4%</span>
             </div>
-            <div class="itemform">
-                <label for="mensaje">Mensaje:</label>
-                <input type="mensaje" id="mensaje" name="mensaje" minlength="10" maxlength="428" size="62" required>
+            <div class="bar-row">
+              <span>PaddleOCR</span>
+              <div class="bar-track"><div class="bar-fill" style="width:97%;background:var(--yellow)"></div></div>
+              <span class="bar-num">97,8%</span>
             </div>
-            <input type="submit" name="boton" value="Enviar">
-        </form>
+            <div class="bar-row">
+              <span>Post-filtro</span>
+              <div class="bar-track"><div class="bar-fill" style="width:99%;background:var(--red)"></div></div>
+              <span class="bar-num">99,1%</span>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-box">
+              <div class="kpi-val">YOLOv8/v11</div>
+              <div class="kpi-lbl" data-i18n="v_k1">Detección con Oriented Bounding Boxes</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val">PaddleOCR</div>
+              <div class="kpi-lbl" data-i18n="v_k2">Extracción robusta sobre crops rectificados</div>
+            </div>
+          </div>
+
+          <div style="margin-top:24px;">
+            <a href="https://github.com/DiegoGijonFernandez/LLM-YOLO-number-plate-detector" target="_blank" rel="noopener" class="lnk" data-i18n="v_repo">Ver pipeline YOLO + Vision-LLM en GitHub ↗</a>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- SECTION 3: FRAUD DETECTION CLASSIFIER -->
+    <section id="fraude" class="band" data-r>
+      <div class="eyebrow"><span class="dot red"></span> <span data-i18n="s3_eye">03 · MACHINE LEARNING FINANCIERO · RISK ANALYTICS</span></div>
+      <h2 class="wave" data-i18n-wave="s3_title">INTENTA COLARLE UNA TRANSACCIÓN</h2>
+      <p class="lead" data-i18n="s3_lead">
+        Clasificador supervisado Random Forest entrenado sobre más de 590.000 registros altamente desbalanceados (1,2% de fraude), optimizado para maximizar el recall bajo cumplimiento FCA y minimización de datos GDPR.
+      </p>
 
-    <!-- Pie de página -->
-    <footer>
-        <p>&copy; 2025 Diego Gijón Fernández. Todos los derechos reservados.</p>
-        <ul id="redessociales">
-            <li><a href="https://linkedin.com/in/diegogijonfernandez" target="_blank"><i class="fab fa-linkedin"></i></a></li>
-            <li><a href="https://github.com/DiegoGijonFernandez" target="_blank"><i class="fab fa-github"></i></a></li>
-            <li><a href="mailto:gijonfernandezdiego@gmail.com"><i class="fas fa-envelope"></i></a></li>
-        </ul>
-    </footer>
+      <div class="pipe-4">
+        <div class="pipe-col">
+          <div class="pipe-step">01 · PREPARAR</div>
+          <h3 data-i18n="p1_h">590k+ registros</h3>
+          <p data-i18n="p1_p">Limpieza de datos, ingeniería de variables temporales y selección de features con Pandas y Scikit-Learn.</p>
+        </div>
+        <div class="pipe-col">
+          <div class="pipe-step">02 · BALANCEAR</div>
+          <h3 data-i18n="p2_h">1,2% fraude real</h3>
+          <p data-i18n="p2_p">Pesos balanceados de clase (balanced class weighting) para evitar que el modelo ignore la clase minoritaria.</p>
+        </div>
+        <div class="pipe-col">
+          <div class="pipe-step">03 · DETECTAR</div>
+          <h3 data-i18n="p3_h">96,27% Recall</h3>
+          <p data-i18n="p3_p">Ensemble Random Forest calibrado para atrapar casi la totalidad de operaciones fraudulentas en milisegundos.</p>
+        </div>
+        <div class="pipe-col">
+          <div class="pipe-step">04 · CUMPLIR</div>
+          <h3 data-i18n="p4_h">FCA &amp; GDPR</h3>
+          <p data-i18n="p4_p">Trazabilidad de decisiones, minimización de PII y umbrales auditables para cumplimiento normativo.</p>
+        </div>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3 style="font-family:var(--disp);font-size:28px;text-transform:uppercase;margin-bottom:10px;" data-i18n="f_sim_h">Mapa interactivo de riesgo</h3>
+          <p style="color:var(--soft);" data-i18n="f_sim_p">
+            Haz clic en cualquier punto del relieve (hora del día × importe) para lanzar una transacción sintética y ver si el modelo la bloquea. Ajusta el umbral de decisión para explorar el compromiso recall/precisión.
+          </p>
+
+          <div class="slider-row">
+            <label for="threshSlider"><span data-i18n="f_thresh">Umbral de alerta del Random Forest:</span> <strong id="threshVal">0.42</strong></label>
+            <input type="range" id="threshSlider" min="0.15" max="0.85" step="0.01" value="0.42" />
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-box">
+              <div class="kpi-val" id="kpiRecall" style="color:var(--red);">96,27%</div>
+              <div class="kpi-lbl" data-i18n="f_k1">Recall sobre fraude</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val" id="kpiPrec" style="color:var(--cyan);">84,1%</div>
+              <div class="kpi-lbl" data-i18n="f_k2">Precisión estimada</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val">590k+</div>
+              <div class="kpi-lbl" data-i18n="f_k3">Transacciones entrenadas</div>
+            </div>
+            <div class="kpi-box">
+              <div class="kpi-val">1,2%</div>
+              <div class="kpi-lbl" data-i18n="f_k4">Tasa base de fraude</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="canvas-card">
+          <div class="canvas-head">
+            <span data-i18n="f_canvas_h">SUPERFICIE DE RIESGO · CLIC PARA PROBAR</span>
+            <span style="color:var(--yellow);">RANDOM FOREST</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="fraudCanvas" width="640" height="390"></canvas>
+          </div>
+          <div class="fraud-readout" id="fraudReadout">
+            <span>TX: 03:15 · €2.480 · Score: <strong>0.89</strong></span>
+            <span class="verdict-flag fraud">BLOQUEADA (FRAUDE)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: INTERACTIVE LAB (PLAYABLE PONG NEAT + PROJECTS) -->
+    <section id="lab" class="band" data-r>
+      <div class="eyebrow"><span class="dot yellow"></span> <span data-i18n="s4_eye">04 · LABORATORIO INTERACTIVO &amp; PROYECTOS I+D</span></div>
+      <h2 class="wave" data-i18n-wave="s4_title">¿TE ATREVES A JUGAR CONTRA MI RED NEURONAL?</h2>
+      <p class="lead" data-i18n="s4_lead">
+        En <strong>Pong AI Evolution</strong> diseñé un agente autónomo con el algoritmo evolutivo NEAT que evoluciona topologías neuronales sin backpropagation. Aquí puedes ver su red disparando en tiempo real o enfrentarte directamente a ella.
+      </p>
+
+      <div class="pong-shell">
+        <div class="pong-controls">
+          <div class="pills" style="margin:0;">
+            <button class="pill active" id="btnPongAI" type="button" data-i18n="pong_watch">Ver IA vs IA (NEAT)</button>
+            <button class="pill" id="btnPongPlay" type="button" data-i18n="pong_play">Juega tú (ratón / ↑↓)</button>
+          </div>
+          <div class="pong-stats">
+            <span>GEN: <strong id="pongGen">14</strong></span>
+            <span>SCORE: <strong id="pongScore">0 — 0</strong></span>
+            <span>FITNESS: <strong id="pongFit">942</strong></span>
+          </div>
+        </div>
+        <canvas id="pongCanvas" width="960" height="360"></canvas>
+      </div>
+
+      <div class="proj-grid">
+        <article class="proj-card">
+          <div>
+            <span class="proj-tag">EDGE AI &amp; IOT · HEALTHCARE</span>
+            <h3 data-i18n="pr1_h">Assistive Care Device for Dementia</h3>
+            <p data-i18n="pr1_p">Sistema IoT con visión por computador en tiempo real para prevención de incendios domésticos en personas con demencia, enviando alertas BLE con feedback háptico y sonoro a una pulsera wearable.</p>
+          </div>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">Computer Vision</span><span class="chip">IoT</span><span class="chip">BLE</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div>
+            <span class="proj-tag">FULL-STACK LLM APP</span>
+            <h3 data-i18n="pr2_h">Agentic Comedic Chatbot</h3>
+            <p data-i18n="pr2_p">Aplicación web conversacional full-stack integrada con la API de OpenAI: gestión de estado por hilos, streaming asíncrono de baja latencia e ingeniería de system prompts.</p>
+          </div>
+          <div>
+            <div class="chips" style="margin-bottom:14px;">
+              <span class="chip">React</span><span class="chip">Node.js</span><span class="chip">OpenAI API</span><span class="chip">Streaming</span>
+            </div>
+            <a href="https://github.com/DiegoGijonFernandez/Agentic-Comedic-Chatbot" target="_blank" rel="noopener" class="lnk">Ver repositorio en GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div>
+            <span class="proj-tag">VISION-LLM + ANPR</span>
+            <h3 data-i18n="pr3_h">LLM + YOLO Number Plate Detector</h3>
+            <p data-i18n="pr3_p">Framework extremo a extremo de reconocimiento automático de matrículas que combina detección en tiempo real con YOLO fine-tuneado y refinamiento contextual mediante Vision-LLMs.</p>
+          </div>
+          <div>
+            <div class="chips" style="margin-bottom:14px;">
+              <span class="chip">Python</span><span class="chip">YOLO</span><span class="chip">Vision-LLMs</span><span class="chip">OpenCV</span>
+            </div>
+            <a href="https://github.com/DiegoGijonFernandez/LLM-YOLO-number-plate-detector" target="_blank" rel="noopener" class="lnk">Ver repositorio en GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div>
+            <span class="proj-tag">BIOINFORMATICS &amp; CLINICAL ML</span>
+            <h3 data-i18n="pr4_h">Predicción Clínica en Cáncer de Mama</h3>
+            <p data-i18n="pr4_p">Modelado multivariante sobre variables clínicas para predecir la respuesta patológica completa (RCP) en pacientes oncológicas, uniendo mi base en Ingeniería de la Salud con Data Mining.</p>
+          </div>
+          <div>
+            <div class="chips" style="margin-bottom:14px;">
+              <span class="chip">Machine Learning</span><span class="chip">R / Python</span><span class="chip">Bioinformatics</span>
+            </div>
+            <a href="https://github.com/DiegoGijonFernandez/Mineria-de-Datos" target="_blank" rel="noopener" class="lnk">Ver repositorio en GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 5: STICKY ODOMETER TIMELINE -->
+    <section id="trayectoria" class="band" data-r>
+      <div class="eyebrow"><span class="dot blue"></span> <span data-i18n="s5_eye">05 · TRAYECTORIA &amp; FORMACIÓN</span></div>
+      <h2 class="wave" data-i18n-wave="s5_title">DE BIOINFORMÁTICA A IA EN PRODUCCIÓN</h2>
+
+      <div class="timeline-grid">
+        <div class="odo-sticky">
+          <div class="odo-label" data-i18n="odo_lbl">AÑO EN FOCO</div>
+          <div class="odometer" id="odometer" aria-live="polite">
+            <div class="odo-col"><div class="odo-strip" data-digit="0"></div></div>
+            <div class="odo-col"><div class="odo-strip" data-digit="1"></div></div>
+            <div class="odo-col"><div class="odo-strip" data-digit="2"></div></div>
+            <div class="odo-col"><div class="odo-strip" data-digit="3"></div></div>
+          </div>
+          <p style="margin-top:14px;font-size:14px;color:var(--soft);" data-i18n="odo_note">
+            Desplázate para recorrer cada etapa profesional y académica desde 2021 hasta hoy.
+          </p>
+        </div>
+
+        <div class="milestones" id="milestones">
+          <article class="ms" data-year="2026">
+            <div class="ms-meta"><span>OCT 2026 — ACTUALIDAD</span><span>NAVARRA, ESPAÑA</span></div>
+            <h3>AI Operations Strategist</h3>
+            <div class="ms-org">Nordex Group</div>
+            <p data-i18n="ms1">Diseño de soluciones LLM corporativas con Hugging Face y pipelines Transformer propios; flujos agénticos con ClaudeCode, Azure AI Foundry y RAG; y conexiones de pipelines de datos en Databricks.</p>
+          </article>
+
+          <article class="ms" data-year="2026">
+            <div class="ms-meta"><span>MAR 2026 — JUN 2026</span><span>MADRID, ESPAÑA</span></div>
+            <h3>AI Engineer Intern</h3>
+            <div class="ms-org">CreativeData</div>
+            <p data-i18n="ms2">Desarrollo de workflows agénticos con LangGraph, MCP y RAG integrando orquestación de herramientas y recuperación de contexto. Pipelines de embeddings con bases vectoriales, APIs REST y Microsoft Azure.</p>
+          </article>
+
+          <article class="ms" data-year="2026">
+            <div class="ms-meta"><span>2025 — 2026</span><span>MÁSTER OFICIAL</span></div>
+            <h3 data-i18n="ms3_h">MSc in Artificial Intelligence &amp; Cloud Computing</h3>
+            <div class="ms-org">UNIR</div>
+            <p data-i18n="ms3">Especialización en diseño, entrenamiento y despliegue de modelos ML/DL (PyTorch, TensorFlow) y arquitecturas cloud (Azure, AWS). TFM: dorsAI, detección y lectura automática de dorsales con YOLO + PaddleOCR.</p>
+          </article>
+
+          <article class="ms" data-year="2025">
+            <div class="ms-meta"><span>OCT 2025 — MAR 2026</span><span>MÁLAGA, ESPAÑA</span></div>
+            <h3>Software Engineer — Full Stack / Data Investigation</h3>
+            <div class="ms-org">Universidad de Málaga</div>
+            <p data-i18n="ms4">Desarrollo de herramientas impulsadas por LLMs y agentes autónomos de IA para evaluación en Espacios de Datos federados, combinando backends Python de alto rendimiento con frameworks de IA.</p>
+          </article>
+
+          <article class="ms" data-year="2025">
+            <div class="ms-meta"><span>ABR 2025 — JUN 2025</span><span>MÁLAGA · NOTA 10/10</span></div>
+            <h3>AI / Software Engineering Intern</h3>
+            <div class="ms-org">Decentralized Security</div>
+            <p data-i18n="ms5">Desarrollo de redes neuronales para Machine Learning y analítica de ciberseguridad. Evaluación académica con distinción máxima (10/10).</p>
+          </article>
+
+          <article class="ms" data-year="2024">
+            <div class="ms-meta"><span>2024 — 2025</span><span>LIVERPOOL, REINO UNIDO</span></div>
+            <h3 data-i18n="ms6_h">Computer Science &amp; Software Engineering (Exchange)</h3>
+            <div class="ms-org">Liverpool John Moores University</div>
+            <p data-i18n="ms6">Estancia internacional centrada en Machine Learning, flujos agénticos (LangGraph, RAG, MCP), Hugging Face, bases de datos vectoriales, Java y arquitecturas RESTful.</p>
+          </article>
+
+          <article class="ms" data-year="2021">
+            <div class="ms-meta"><span>2021 — 2025</span><span>MÁLAGA, ESPAÑA</span></div>
+            <h3 data-i18n="ms7_h">Grado en Ingeniería de la Salud (Bioinformática)</h3>
+            <div class="ms-org">Universidad de Málaga</div>
+            <p data-i18n="ms7">Sólida formación en Python, R, SQL, análisis de datos y algoritmos de Machine Learning. TFG enfocado en diseño, entrenamiento y evaluación de arquitecturas de redes neuronales profundas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FILTERABLE TECH STACK, CERTIFICATIONS & LANGUAGES -->
+    <section id="stack" class="band" data-r>
+      <div class="eyebrow"><span class="dot"></span> <span data-i18n="s6_eye">06 · STACK TÉCNICO, CERTIFICACIONES E IDIOMAS</span></div>
+      <h2 class="wave" data-i18n-wave="s6_title">HERRAMIENTAS DEL DÍA A DÍA</h2>
+
+      <div class="pills" id="stackPills">
+        <button class="pill active" data-filter="all" data-i18n="st_all">Todo</button>
+        <button class="pill" data-filter="llm">LLMs &amp; Agentes</button>
+        <button class="pill" data-filter="ml">ML &amp; Visión</button>
+        <button class="pill" data-filter="cloud">Cloud &amp; Data</button>
+        <button class="pill" data-filter="certs" data-i18n="st_certs">Certificaciones e Idiomas</button>
+      </div>
+
+      <div class="stack-grid" id="stackGrid">
+        <div class="stack-cell" data-cat="llm">
+          <h3>LLMs &amp; Agentic AI</h3>
+          <ul class="stack-list">
+            <li>LangGraph</li><li>RAG</li><li>MCP</li><li>Hugging Face</li><li>Azure AI Foundry</li><li>OpenAI API</li><li>ClaudeCode</li><li>Embeddings</li><li>Vector Databases</li><li>Prompt Engineering</li>
+          </ul>
+        </div>
+        <div class="stack-cell" data-cat="ml">
+          <h3>Machine Learning &amp; CV</h3>
+          <ul class="stack-list">
+            <li>PyTorch</li><li>TensorFlow</li><li>Scikit-Learn</li><li>YOLOv8 / v11</li><li>PaddleOCR</li><li>OpenCV</li><li>Neural Networks</li><li>NEAT / Genetic Alg.</li><li>Risk Analytics</li>
+          </ul>
+        </div>
+        <div class="stack-cell" data-cat="cloud">
+          <h3>Lenguajes &amp; Datos</h3>
+          <ul class="stack-list">
+            <li>Python</li><li>Java</li><li>SQL</li><li>R</li><li>Pandas</li><li>Databricks</li><li>ETL Pipelines</li><li>Power BI</li><li>Power Automate</li>
+          </ul>
+        </div>
+        <div class="stack-cell" data-cat="cloud">
+          <h3>Cloud &amp; Full-Stack</h3>
+          <ul class="stack-list">
+            <li>Microsoft Azure</li><li>AWS</li><li>Docker</li><li>CI/CD</li><li>REST APIs</li><li>React</li><li>Node.js</li><li>Git / GitHub</li><li>Linux / macOS</li>
+          </ul>
+        </div>
+        <div class="stack-cell" data-cat="certs">
+          <h3 data-i18n="st_c_h">Certificaciones</h3>
+          <ul class="stack-list">
+            <li>Microsoft Azure Fundamentals</li><li>AI Fundamentals (LinkedIn)</li><li>Big Data &amp; ML (UGR)</li><li>Python Programming (UNIR)</li><li>Java Full-Stack Bootcamp (Esplai)</li><li>HTML &amp; CSS (Mastermind)</li>
+          </ul>
+        </div>
+        <div class="stack-cell" data-cat="certs">
+          <h3 data-i18n="st_l_h">Idiomas &amp; Movilidad</h3>
+          <ul class="stack-list">
+            <li>🇪🇸 Español · Nativo</li><li>🇬🇧 Inglés · C1 Cambridge / Bilingüe</li><li>🇫🇷 Francés · DELF B2</li><li>🚗 Permiso de conducir</li><li>📍 Madrid / Remoto / Europa</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CONTACT -->
+    <section id="contacto" class="band" data-r>
+      <div class="contact-grid">
+        <div>
+          <div class="eyebrow"><span class="dot red"></span> <span data-i18n="s7_eye">07 · CONTACTO DIRECTO</span></div>
+          <div class="att" id="attWord" aria-label="Hablamos"></div>
+          <p class="lead" data-i18n="s7_lead">
+            Abierto a retos en IA Generativa, Sistemas Agénticos, Machine Learning e Ingeniería de Software en Madrid, híbrido, remoto o Europa.
+          </p>
+          <a href="mailto:gijonfernandezdiego@gmail.com" class="contact-email lnk">gijonfernandezdiego@gmail.com</a>
+          <div class="contact-links">
+            <button id="btnCopyEmail" class="btn-primary" type="button" data-i18n="btn_copy">Copiar correo</button>
+            <a href="assets/Diego_Gijon_Fernandez_CV.pdf" download class="btn-ghost" data-i18n="cta_cv">↓ Descargar CV (PDF)</a>
+            <a href="https://www.linkedin.com/in/diegogijonfernandez" target="_blank" rel="noopener" class="lnk">LinkedIn ↗</a>
+            <a href="https://github.com/DiegoGijonFernandez" target="_blank" rel="noopener" class="lnk">GitHub ↗</a>
+            <a href="tel:+34640106884" class="lnk">+34 640 106 884</a>
+          </div>
+        </div>
+        <div class="contact-photo">
+          <img src="assets/portrait-bw.jpg" alt="Diego Gijón Fernández" loading="lazy" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FAST EXECUTIVE CV MODE (#rapida) ==================== -->
+  <section id="rapida" aria-label="Versión rápida del CV">
+    <div class="rap-head">
+      <img src="assets/portrait-bw.jpg" alt="Diego Gijón Fernández" />
+      <div>
+        <h2 style="font-size:clamp(28px,4vw,44px);margin-bottom:6px;">DIEGO GIJÓN FERNÁNDEZ</h2>
+        <p style="font-weight:600;margin-bottom:8px;" data-i18n="hero_role">AI &amp; ML Software Engineer · Nordex Group</p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;font-size:14px;">
+          <a href="mailto:gijonfernandezdiego@gmail.com" class="lnk">gijonfernandezdiego@gmail.com</a>
+          <a href="tel:+34640106884" class="lnk">+34 640 106 884</a>
+          <a href="https://www.linkedin.com/in/diegogijonfernandez" target="_blank" rel="noopener" class="lnk">LinkedIn ↗</a>
+          <a href="https://github.com/DiegoGijonFernandez" target="_blank" rel="noopener" class="lnk">GitHub ↗</a>
+          <a href="assets/Diego_Gijon_Fernandez_CV.pdf" download class="lnk" data-i18n="cta_cv">↓ Descargar CV (PDF)</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="rap-sec">
+      <h3 data-i18n="r_exp">Experiencia</h3>
+      <div class="rap-row"><span class="rap-date">Oct 2026 — Present</span><div><strong>AI Operations Strategist · Nordex Group</strong> — Enterprise LLMs (Hugging Face, Transformers), agentic workflows (ClaudeCode, Azure AI Foundry, RAG), Databricks pipelines.</div></div>
+      <div class="rap-row"><span class="rap-date">Mar 2026 — Jun 2026</span><div><strong>AI Engineer Intern · CreativeData (Madrid)</strong> — Agentic AI workflows (LangGraph, MCP, RAG), vector DB embedding pipelines, REST APIs, Microsoft Azure.</div></div>
+      <div class="rap-row"><span class="rap-date">Oct 2025 — Mar 2026</span><div><strong>Software Engineer — Full Stack / Data · Universidad de Málaga</strong> — Autonomous LLM agents for federated Data Spaces; high-performance Python backends.</div></div>
+      <div class="rap-row"><span class="rap-date">Apr 2025 — Jun 2025</span><div><strong>AI / Software Engineering Intern · Decentralized Security</strong> — Deep learning neural networks for security analytics (Grade: 10/10).</div></div>
+    </div>
+
+    <div class="rap-sec">
+      <h3 data-i18n="r_edu">Formación</h3>
+      <div class="rap-row"><span class="rap-date">2025 — 2026</span><div><strong>MSc in Artificial Intelligence &amp; Cloud Computing · UNIR</strong> — PyTorch, TensorFlow, Azure, AWS. Thesis: dorsAI (YOLOv8/v11 OBB + PaddleOCR).</div></div>
+      <div class="rap-row"><span class="rap-date">2024 — 2025</span><div><strong>Computer Science &amp; Software Engineering (Exchange) · Liverpool John Moores University</strong> — ML, LangGraph, RAG, MCP, Hugging Face, Java, REST APIs.</div></div>
+      <div class="rap-row"><span class="rap-date">2021 — 2025</span><div><strong>BSc in Health Engineering (Bioinformatics) · Universidad de Málaga</strong> — Python, R, SQL, Data Analysis, Deep Neural Networks thesis.</div></div>
+    </div>
+
+    <div class="rap-sec">
+      <h3 data-i18n="r_proj">Proyectos destacados</h3>
+      <div class="rap-row"><span class="rap-date">Computer Vision</span><div><strong>dorsAI</strong> — Automated race number detection pipeline with YOLOv8/v11 OBB, OpenCV &amp; PaddleOCR.</div></div>
+      <div class="rap-row"><span class="rap-date">Financial ML</span><div><strong>Fraud Detection Classifier</strong> — Random Forest on 590,000+ imbalanced transactions (1.2% fraud), <strong>96.27% Recall</strong>, FCA &amp; GDPR compliant.</div></div>
+      <div class="rap-row"><span class="rap-date">Neuroevolution</span><div><strong>Pong AI Evolution</strong> — Autonomous NEAT agent evolving neural topologies without backpropagation.</div></div>
+      <div class="rap-row"><span class="rap-date">Edge AI &amp; IoT</span><div><strong>Assistive Care Device for Dementia</strong> — Real-time CV domestic fire hazard detection + BLE haptic/audible wristband.</div></div>
+      <div class="rap-row"><span class="rap-date">Full-Stack LLM</span><div><strong>Agentic Comedic Chatbot</strong> — React + Node.js + OpenAI API low-latency streaming &amp; thread state.</div></div>
+    </div>
+
+    <div class="rap-sec" style="border-bottom:none;">
+      <h3 data-i18n="r_stack">Stack, Certificaciones e Idiomas</h3>
+      <p style="color:var(--soft);font-size:15px;">
+        <strong>AI/ML:</strong> Python, LLMs, LangGraph, RAG, MCP, Hugging Face, Azure AI Foundry, PyTorch, TensorFlow, Scikit-Learn, YOLO, OpenCV, PaddleOCR, Vector DBs.<br />
+        <strong>Cloud &amp; Eng:</strong> Microsoft Azure (Certified), AWS, Databricks, Docker, CI/CD, SQL, Java, REST APIs, React, Node.js, Git.<br />
+        <strong>Languages:</strong> Spanish (Native) · English (Cambridge C1 / Bilingual) · French (DELF B2).
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Diego Gijón Fernández · Built with Python/AI passion</span>
+    <a href="#top" class="lnk" data-i18n="back_top">Volver arriba ↑</a>
+  </footer>
+
+  <div class="toast" id="toast">Correo copiado al portapapeles</div>
+
+  <script src="app.js"></script>
 </body>
 </html>
