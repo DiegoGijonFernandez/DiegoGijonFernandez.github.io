@@ -511,53 +511,118 @@ h2 {
   color: var(--soft);
 }
 
-/* Clean Static Editorial Portrait (no distortion/slicing) */
-.portrait-stage {
+/* Executive Proof Panel (Hero right column — replaces first photo) */
+.proof-panel {
   position: relative;
   width: 100%;
-  aspect-ratio: 3 / 4;
-  max-width: 420px;
-  justify-self: end;
-  background: #f5f4f8;
+  background: var(--bg-card);
   border: 1px solid var(--line-strong);
   border-radius: 16px;
+  padding: 22px 24px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.36);
   overflow: hidden;
-  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.portrait-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 14%;
-  display: block;
-  filter: grayscale(100%) contrast(1.06);
-  transition: filter 0.5s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.portrait-stage:hover .portrait-img {
-  filter: grayscale(0%) contrast(1.03);
-  transform: scale(1.02);
-}
-
-.portrait-badge {
+.proof-panel::before {
+  content: '';
   position: absolute;
-  bottom: 12px;
-  left: 12px;
-  right: 12px;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(25, 211, 255, 0.12), transparent 60%);
+}
+
+.proof-panel:hover::before {
+  opacity: 1;
+}
+
+.proof-panel::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--heat);
+}
+
+.proof-top {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 8px;
-  padding: 9px 13px;
-  border-radius: 10px;
-  background: rgba(18, 14, 22, 0.86);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: #fff;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--fg);
+}
+
+.proof-lang {
+  color: var(--cyan);
+  font-weight: 700;
+}
+
+.proof-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.proof-item {
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--line);
+}
+
+.proof-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.proof-k {
+  display: block;
   font-family: var(--mono);
   font-size: 11px;
-  letter-spacing: 0.04em;
-  backdrop-filter: blur(10px);
+  letter-spacing: 0.05em;
+  color: var(--cyan);
+  margin-bottom: 3px;
+}
+
+.proof-item:nth-child(2) .proof-k { color: var(--blue); }
+.proof-item:nth-child(3) .proof-k { color: var(--yellow); }
+.proof-item:nth-child(4) .proof-k { color: var(--red); }
+
+.proof-item strong {
+  display: block;
+  font-family: var(--disp);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--fg);
+  margin-bottom: 4px;
+}
+
+.proof-item p {
+  font-size: 13.5px;
+  color: var(--soft);
+  line-height: 1.48;
+}
+
+.proof-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 13.5px;
 }
 
 .status-dot {
@@ -1313,27 +1378,10 @@ body.modo-rapido .nav-links {
     grid-template-columns: 1fr;
   }
   .hero-grid {
-    gap: 28px;
+    gap: 24px;
   }
-  .portrait-stage {
-    order: -1;
-    justify-self: center;
-    max-width: 280px;
-    aspect-ratio: 4 / 5;
-    border-radius: 18px;
-  }
-  .portrait-img {
-    object-position: center 12%;
-    filter: grayscale(0%) contrast(1.02);
-  }
-  .portrait-badge {
-    bottom: 8px;
-    left: 8px;
-    right: 8px;
-    padding: 7px 10px;
-    font-size: 10px;
-    flex-wrap: nowrap;
-    white-space: nowrap;
+  .proof-panel {
+    padding: 18px;
   }
   .contact-photo {
     justify-self: center;
@@ -1384,17 +1432,8 @@ body.modo-rapido .nav-links {
     padding: 5px 9px;
     font-size: 11.5px;
   }
-  .portrait-stage {
-    max-width: 245px;
-    aspect-ratio: 4 / 5;
-  }
-  .portrait-badge {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 3px;
-    padding: 7px 10px;
-    font-size: 10px;
-    white-space: normal;
+  .proof-panel {
+    padding: 16px;
   }
   h1 {
     font-size: clamp(50px, 14vw, 68px);
